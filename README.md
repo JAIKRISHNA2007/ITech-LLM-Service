@@ -60,9 +60,9 @@ The script updates this table automatically. Use `--trials 3` for more represent
 <!-- BENCHMARK_START -->
 | Provider | Model | First content (s) | Total (s) | Successful trials | Status |
 |---|---|---:|---:|---:|---|
-| Gemini | `gemini-3.1-flash-lite` | — | — | 0/1 | HTTP 503 |
-| Groq | `openai/gpt-oss-20b` | 0.641 | 0.745 | 1/1 | OK |
-| NVIDIA | `nvidia/nemotron-3.5-lightning-30b-a3b` | 3.853 | 4.332 | 1/1 | OK |
+| Gemini | `gemini-3.5-flash-lite` | 5.039 | 5.279 | 1/1 | OK |
+| Groq | `openai/gpt-oss-20b` | 1.054 | 1.082 | 1/1 | OK |
+| NVIDIA | `nvidia/nemotron-3.5-lightning-30b-a3b` | 3.667 | 4.323 | 1/1 | OK |
 <!-- BENCHMARK_END -->
 
 ## Tests
@@ -118,7 +118,7 @@ On Render, set `VERCEL_ORIGIN=https://itech-llm-service-frontend.vercel.app` and
 | Local chat streaming | HTTP 200; Groq response received after Gemini failure |
 | Local structured extraction | HTTP 200; name Rahul, amount 500, date 3 Dec |
 | Local cache | MISS followed by HIT |
-| Direct provider latency benchmark | Groq and NVIDIA succeeded; Gemini returned HTTP 503 in the latest recorded run |
+| Direct provider latency benchmark | All three providers succeeded in the latest recorded run |
 | Local Docker build and run | Build completed; container health endpoint returned HTTP 200 |
 | Render deployment | Deployed successfully; live chat returned HTTP 200 and completed SSE response |
 | Vercel frontend | Production deployed; live chat returned Groq responses; repeated identical questions returned Cache: HIT |
