@@ -3,6 +3,8 @@ import asyncio
 import json
 import logging
 import os
+import re
+from datetime import date
 from collections import OrderedDict
 from dataclasses import dataclass
 from time import monotonic
@@ -13,7 +15,7 @@ from dotenv import load_dotenv
 from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import StreamingResponse
-from pydantic import BaseModel, ConfigDict, Field, FiniteFloat, ValidationError
+from pydantic import BaseModel, ConfigDict, Field, FiniteFloat, ValidationError, field_validator
 
 load_dotenv()
 
@@ -73,11 +75,55 @@ class ExtractRequest(BaseModel):
     text: str = Field(min_length=1, max_length=8000)
 
 
+# Validate explicit calendar dates without guessing incomplete or ambiguous ones.
+MONTHS = {
+    name: number
+    for number, names in enumerate(
+        ("jan january", "feb february", "mar march", "apr april", "may",
+         "jun june", "jul july", "aug august", "sep sept september",
+         "oct october", "nov november", "dec december"), 1
+    )
+    for name in names.split()
+}
+MONTH_PATTERN = "|".join(sorted(MONTHS, key=len, reverse=True))
+EXPLICIT_DATES = (
+    re.compile(r"\b(?P<day>\d{1,2})(?:st|nd|rd|th)?\s+(?P<month>"
+               + MONTH_PATTERN + r")\s*,?\s+(?P<year>\d{4})\b", re.I),
+    re.compile(r"\b(?P<month>" + MONTH_PATTERN
+               + r")\s+(?P<day>\d{1,2})(?:st|nd|rd|th)?,?\s+(?P<year>\d{4})\b", re.I),
+    re.compile(r"\b(?P<year>\d{4})-(?P<month>\d{2})-(?P<day>\d{2})\b"),
+)
+
+
+def validate_calendar_dates(text: str) -> None:
+    for pattern in EXPLICIT_DATES:
+        for match in pattern.finditer(text):
+            parts = match.groupdict()
+            month = parts["month"].lower()
+            try:
+                date(
+                    int(parts["year"]),
+                    int(month) if month.isdigit() else MONTHS[month],
+                    int(parts["day"]),
+                )
+            except ValueError:
+                raise ValueError(
+                    f"Invalid calendar date: {match.group(0)}"
+                ) from None
+
+
 class Extracted(BaseModel):
     model_config = ConfigDict(extra="forbid")
     name: str | None
     amount: FiniteFloat | None
     date: str | None
+
+    @field_validator("date")
+    @classmethod
+    def check_date(cls, value: str | None) -> str | None:
+        if value is not None:
+            validate_calendar_dates(value)
+        return value
 
 
 # Bounded, process-local cache.
@@ -344,6 +390,11 @@ async def chat(request: ChatRequest):
 
 @app.post("/extract")
 async def extract(request: ExtractRequest):
+
+    try:
+        validate_calendar_dates(request.text)
+    except ValueError as exc:
+        raise HTTPException(status_code=422, detail=str(exc)) from exc
 
     key = ("extract", request.text)
     saved = cache_get(key)
