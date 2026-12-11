@@ -72,3 +72,44 @@ def test_interruption_not_cached(monkeypatch):
 def test_health_and_validation():
     assert client.get("/health").json()["status"] == "ok"
     assert client.post("/chat", json={"message": ""}).status_code == 422
+
+
+@pytest.mark.parametrize("value", [
+    "30 February 2026", "29 February 2025", "31 April 2026",
+    "2026-02-30", "February 30, 2026",
+])
+def test_extract_rejects_impossible_input_dates(monkeypatch, value):
+    async def complete(p, messages):
+        pytest.fail("Invalid input must be rejected before calling a provider")
+    monkeypatch.setattr(main, "complete_model", complete)
+    response = client.post("/extract", json={"text": f"Rahul paid 500 rupees on {value}."})
+    assert response.status_code == 422
+    assert "Invalid calendar date" in response.json()["detail"]
+    assert not main.cache
+
+
+@pytest.mark.parametrize("value", [
+    "28 February 2026", "29 February 2024", "2024-02-29",
+    "3 Dec", "07/08/26", "Diwali", "last week", None,
+])
+def test_extract_preserves_valid_or_ambiguous_dates(monkeypatch, value):
+    async def complete(p, messages):
+        return json.dumps({"name": "Rahul", "amount": 500, "date": value})
+    monkeypatch.setattr(main, "complete_model", complete)
+    response = client.post("/extract", json={"text": f"Rahul paid 500 rupees on {value}."})
+    assert response.status_code == 200
+    assert response.json()["data"]["date"] == value
+
+
+def test_extract_rejects_invalid_model_date_and_falls_back(monkeypatch):
+    calls = []
+    async def complete(p, messages):
+        calls.append(p.name)
+        value = "30 February 2026" if p.name == "Gemini" else "28 February 2026"
+        return json.dumps({"name": "Rahul", "amount": 500, "date": value})
+    monkeypatch.setattr(main, "complete_model", complete)
+    response = client.post("/extract", json={"text": "Rahul paid 500 rupees on 28 February 2026."})
+    assert response.status_code == 200
+    assert response.json()["provider"] == "Groq"
+    assert response.json()["data"]["date"] == "28 February 2026"
+    assert calls == ["Gemini", "Groq"]
