@@ -9,7 +9,7 @@ jobs:
         with:
           python-version: '3.11'
       - run: pip install -r requirements.txt pytest
-      - run: pytest -q
+      - run: python -m pytest -q
       - run: python eval.py --n 10 --min-score 0.70
         env:
           NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
