@@ -242,7 +242,9 @@ async def complete_model(p, messages):
 
         response.raise_for_status()
 
-        return response.json()["choices"][0]["message"]["content"]
+        body = response.json()
+        record_usage(p.model, body.get("usage"))
+        return body["choices"][0]["message"]["content"]
 
 
 def sse(event, data):
@@ -276,6 +278,7 @@ def home():
         "routes": [
             "POST /chat",
             "POST /extract",
+            "POST /answer",
             "GET /health",
         ],
     }
@@ -459,3 +462,11 @@ async def extract(request: ExtractRequest):
         "All configured AI providers failed "
         "or returned invalid extraction JSON.",
     )
+
+
+# M2 document question answering
+from rag_m2 import AnswerRequest, AnswerResponse, answer_document, record_usage
+
+@app.post("/answer", response_model=AnswerResponse)
+async def answer(request: AnswerRequest):
+    return await answer_document(request)

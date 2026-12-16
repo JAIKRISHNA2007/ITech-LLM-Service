@@ -1,0 +1,3323 @@
+{
+  "baseline": [
+    {
+      "id": "Q01",
+      "question": "When was the pilot phase of the SVAMITVA scheme launched?",
+      "type": "text",
+      "expected_answer": "24 April 2020",
+      "expected_page": 4,
+      "answer": {
+        "answer": "24th April 2020 [p.4]",
+        "found": true,
+        "citations": [
+          {
+            "source": "SVAMITVA reform booklet (May 2023).pdf",
+            "page": 4,
+            "quote": "Introduction SVAMITVA (Survey of Villages and Mapping with Improvised Technology in Village Areas) has been envisioned as a Central Sector Scheme to provide an integrated inhabited(abadi) property ownership solution for rural India. The Pilot Phase of the Scheme was launched by the Hon'ble Prime Minister on 24th April 2020 on the occasion of the National Panchayati Raj Day. The demarcation of rural inhabited land is done using Drone Surveying technology with the collaborative efforts of the Ministry of Panchayati Raj, Survey of India, National Informatics Centre (NIC), State Revenue Departments and State Panchayati Raj Departments. This will provide the ‘record of rights’ to village household owners in the form of Property Cards/Title Deeds. Meri Sampatti Mera Haq 4"
+          }
+        ]
+      },
+      "correct": true,
+      "page_in_top5": true,
+      "page_cited": true,
+      "stage_pages": {
+        "vector": [
+          4,
+          12,
+          20,
+          22,
+          11
+        ]
+      },
+      "seconds": 1.5241400000086287,
+      "usage": [
+        {
+          "model": "nvidia/nemotron-3.5-embed-1b",
+          "kind": "embedding",
+          "input": 16,
+          "output": null
+        },
+        {
+          "model": "gemini-3.5-flash-lite",
+          "kind": "generation",
+          "input": 1015,
+          "output": 32
+        }
+      ],
+      "rerank_score": null,
+      "error": null
+    },
+    {
+      "id": "Q02",
+      "question": "What type of government scheme is SVAMITVA?",
+      "type": "text",
+      "expected_answer": "Central Sector Scheme",
+      "expected_page": 4,
+      "answer": {
+        "answer": "Central Sector Scheme [p.4]",
+        "found": true,
+        "citations": [
+          {
+            "source": "SVAMITVA reform booklet (May 2023).pdf",
+            "page": 4,
+            "quote": "Introduction SVAMITVA (Survey of Villages and Mapping with Improvised Technology in Village Areas) has been envisioned as a Central Sector Scheme to provide an integrated inhabited(abadi) property ownership solution for rural India. The Pilot Phase of the Scheme was launched by the Hon'ble Prime Minister on 24th April 2020 on the occasion of the National Panchayati Raj Day. The demarcation of rural inhabited land is done using Drone Surveying technology with the collaborative efforts of the Ministry of Panchayati Raj, Survey of India, National Informatics Centre (NIC), State Revenue Departments and State Panchayati Raj Departments. This will provide the ‘record of rights’ to village household owners in the form of Property Cards/Title Deeds. Meri Sampatti Mera Haq 4"
+          }
+        ]
+      },
+      "correct": true,
+      "page_in_top5": true,
+      "page_cited": true,
+      "stage_pages": {
+        "vector": [
+          4,
+          14,
+          20,
+          11,
+          14
+        ]
+      },
+      "seconds": 2.0171345000126166,
+      "usage": [
+        {
+          "model": "nvidia/nemotron-3.5-embed-1b",
+          "kind": "embedding",
+          "input": 13,
+          "output": null
+        },
+        {
+          "model": "gemini-3.5-flash-lite",
+          "kind": "generation",
+          "input": 1100,
+          "output": 26
+        }
+      ],
+      "rerank_score": null,
+      "error": null
+    },
+    {
+      "id": "Q03",
+      "question": "What technology is used to demarcate rural inhabited land?",
+      "type": "text",
+      "expected_answer": "Drone surveying",
+      "expected_page": 4,
+      "answer": {
+        "answer": "Drone Surveying technology [p.4]",
+        "found": true,
+        "citations": [
+          {
+            "source": "SVAMITVA reform booklet (May 2023).pdf",
+            "page": 4,
+            "quote": "Introduction SVAMITVA (Survey of Villages and Mapping with Improvised Technology in Village Areas) has been envisioned as a Central Sector Scheme to provide an integrated inhabited(abadi) property ownership solution for rural India. The Pilot Phase of the Scheme was launched by the Hon'ble Prime Minister on 24th April 2020 on the occasion of the National Panchayati Raj Day. The demarcation of rural inhabited land is done using Drone Surveying technology with the collaborative efforts of the Ministry of Panchayati Raj, Survey of India, National Informatics Centre (NIC), State Revenue Departments and State Panchayati Raj Departments. This will provide the ‘record of rights’ to village household owners in the form of Property Cards/Title Deeds. Meri Sampatti Mera Haq 4"
+          }
+        ]
+      },
+      "correct": true,
+      "page_in_top5": true,
+      "page_cited": true,
+      "stage_pages": {
+        "vector": [
+          4,
+          5,
+          5,
+          18,
+          14
+        ]
+      },
+      "seconds": 5.538670199995977,
+      "usage": [
+        {
+          "model": "nvidia/nemotron-3.5-embed-1b",
+          "kind": "embedding",
+          "input": 13,
+          "output": null
+        },
+        {
+          "model": "gemini-3.5-flash-lite",
+          "kind": "generation",
+          "input": 1597,
+          "output": 27
+        }
+      ],
+      "rerank_score": null,
+      "error": null
+    },
+    {
+      "id": "Q04",
+      "question": "What form of ownership document is provided to village household owners?",
+      "type": "text",
+      "expected_answer": "Property cards or title deeds",
+      "expected_page": 4,
+      "answer": {
+        "answer": "Property Cards/Title Deeds [p.4]",
+        "found": true,
+        "citations": [
+          {
+            "source": "SVAMITVA reform booklet (May 2023).pdf",
+            "page": 4,
+            "quote": "Introduction SVAMITVA (Survey of Villages and Mapping with Improvised Technology in Village Areas) has been envisioned as a Central Sector Scheme to provide an integrated inhabited(abadi) property ownership solution for rural India. The Pilot Phase of the Scheme was launched by the Hon'ble Prime Minister on 24th April 2020 on the occasion of the National Panchayati Raj Day. The demarcation of rural inhabited land is done using Drone Surveying technology with the collaborative efforts of the Ministry of Panchayati Raj, Survey of India, National Informatics Centre (NIC), State Revenue Departments and State Panchayati Raj Departments. This will provide the ‘record of rights’ to village household owners in the form of Property Cards/Title Deeds. Meri Sampatti Mera Haq 4"
+          }
+        ]
+      },
+      "correct": true,
+      "page_in_top5": true,
+      "page_cited": true,
+      "stage_pages": {
+        "vector": [
+          4,
+          5,
+          5,
+          12,
+          18
+        ]
+      },
+      "seconds": 1.7849264999968,
+      "usage": [
+        {
+          "model": "nvidia/nemotron-3.5-embed-1b",
+          "kind": "embedding",
+          "input": 14,
+          "output": null
+        },
+        {
+          "model": "gemini-3.5-flash-lite",
+          "kind": "generation",
+          "input": 1536,
+          "output": 28
+        }
+      ],
+      "rerank_score": null,
+      "error": null
+    },
+    {
+      "id": "Q05",
+      "question": "Before SVAMITVA, government surveys of rural land were mainly restricted to what kind of land?",
+      "type": "text",
+      "expected_answer": "Agricultural land",
+      "expected_page": 5,
+      "answer": {
+        "answer": "agricultural land [p.5]",
+        "found": true,
+        "citations": [
+          {
+            "source": "SVAMITVA reform booklet (May 2023).pdf",
+            "page": 5,
+            "quote": "Need for Reform Since independence, government surveys of rural land have been restricted to agricultural land. In several states the inhabited areas of villages – known as “abadi” land in Uttar Pradesh and Madhya Pradesh, ”lal dora” land in Punjab and Haryana, “gaothan” land in Maharashtra and Gujarat, among others – have largely remained out of the purview of such surveys. As a result, many village communities across India do not possess record of rights, and their claim of ownership over land in “abadi” area depends largely on their actual possession of the property. In the absence of a legal document, the owners of the properties in the rural areas are not able to utilize their own property as a"
+          }
+        ]
+      },
+      "correct": true,
+      "page_in_top5": true,
+      "page_cited": true,
+      "stage_pages": {
+        "vector": [
+          5,
+          18,
+          4,
+          14,
+          11
+        ]
+      },
+      "seconds": 4.2547318000142695,
+      "usage": [
+        {
+          "model": "nvidia/nemotron-3.5-embed-1b",
+          "kind": "embedding",
+          "input": 22,
+          "output": null
+        },
+        {
+          "model": "gemini-3.5-flash-lite",
+          "kind": "generation",
+          "input": 1590,
+          "output": 25
+        }
+      ],
+      "rerank_score": null,
+      "error": null
+    },
+    {
+      "id": "Q06",
+      "question": "What are rural inhabited areas called in Punjab and Haryana?",
+      "type": "text",
+      "expected_answer": "Lal dora",
+      "expected_page": 5,
+      "answer": {
+        "answer": "lal dora [p.5]",
+        "found": true,
+        "citations": [
+          {
+            "source": "SVAMITVA reform booklet (May 2023).pdf",
+            "page": 5,
+            "quote": "Need for Reform Since independence, government surveys of rural land have been restricted to agricultural land. In several states the inhabited areas of villages – known as “abadi” land in Uttar Pradesh and Madhya Pradesh, ”lal dora” land in Punjab and Haryana, “gaothan” land in Maharashtra and Gujarat, among others – have largely remained out of the purview of such surveys. As a result, many village communities across India do not possess record of rights, and their claim of ownership over land in “abadi” area depends largely on their actual possession of the property. In the absence of a legal document, the owners of the properties in the rural areas are not able to utilize their own property as a"
+          }
+        ]
+      },
+      "correct": true,
+      "page_in_top5": true,
+      "page_cited": true,
+      "stage_pages": {
+        "vector": [
+          5,
+          4,
+          14,
+          5,
+          14
+        ]
+      },
+      "seconds": 3.4489090999850305,
+      "usage": [
+        {
+          "model": "nvidia/nemotron-3.5-embed-1b",
+          "kind": "embedding",
+          "input": 15,
+          "output": null
+        },
+        {
+          "model": "gemini-3.5-flash-lite",
+          "kind": "generation",
+          "input": 1089,
+          "output": 25
+        }
+      ],
+      "rerank_score": null,
+      "error": null
+    },
+    {
+      "id": "Q07",
+      "question": "What application allows beneficiaries to access property cards?",
+      "type": "text",
+      "expected_answer": "DigiLocker",
+      "expected_page": 10,
+      "answer": {
+        "answer": "DigiLocker App [p.10]",
+        "found": true,
+        "citations": [
+          {
+            "source": "SVAMITVA reform booklet (May 2023).pdf",
+            "page": 10,
+            "quote": "SVAMITVA is Leveraging Technology at Scale- Digi-Locker & Dashboard Property cards are now available in DigiLocker app. Beneficiaries can now view and download the property card through the DigiLocker App. Online Monitoring System - A centralized online monitoring and reporting dashboard for real-time progress monitoring of SVAMITVA implementation. SVAMITVA Dashboard Meri Sampatti Mera Haq 10"
+          }
+        ]
+      },
+      "correct": true,
+      "page_in_top5": true,
+      "page_cited": true,
+      "stage_pages": {
+        "vector": [
+          10,
+          12,
+          14,
+          18,
+          4
+        ]
+      },
+      "seconds": 4.993042300004163,
+      "usage": [
+        {
+          "model": "nvidia/nemotron-3.5-embed-1b",
+          "kind": "embedding",
+          "input": 11,
+          "output": null
+        },
+        {
+          "model": "gemini-3.5-flash-lite",
+          "kind": "generation",
+          "input": 1537,
+          "output": 28
+        }
+      ],
+      "rerank_score": null,
+      "error": null
+    },
+    {
+      "id": "Q08",
+      "question": "How many states and union territories had signed an MoU, according to the booklet coverage section?",
+      "type": "text",
+      "expected_answer": "31",
+      "expected_page": 11,
+      "answer": {
+        "answer": "31 States and UTs [p.11]",
+        "found": true,
+        "citations": [
+          {
+            "source": "SVAMITVA reform booklet (May 2023).pdf",
+            "page": 11,
+            "quote": "Coverage MoU signed with 31 States and UTs for implementation of SVAMITVA Scheme. Nearl y 2.38 lakh villages covered till 31st March 2023 and remaining villages planned to be covered with drone survey by March 2024. Broad Activities of the Scheme Include Meri Sampatti Mera Haq 11"
+          }
+        ]
+      },
+      "correct": true,
+      "page_in_top5": true,
+      "page_cited": true,
+      "stage_pages": {
+        "vector": [
+          11,
+          22,
+          12,
+          5,
+          20
+        ]
+      },
+      "seconds": 3.6548716999968747,
+      "usage": [
+        {
+          "model": "nvidia/nemotron-3.5-embed-1b",
+          "kind": "embedding",
+          "input": 22,
+          "output": null
+        },
+        {
+          "model": "gemini-3.5-flash-lite",
+          "kind": "generation",
+          "input": 1007,
+          "output": 29
+        }
+      ],
+      "rerank_score": null,
+      "error": null
+    },
+    {
+      "id": "Q09",
+      "question": "How many villages were included in the first milestone of physical property-card distribution on 11 October 2020?",
+      "type": "text",
+      "expected_answer": "763",
+      "expected_page": 12,
+      "answer": {
+        "answer": "763 [p.12]",
+        "found": true,
+        "citations": [
+          {
+            "source": "SVAMITVA reform booklet (May 2023).pdf",
+            "page": 12,
+            "quote": "Launch of the Property Card Distribution by Hon’ble Prime Minister As a first milestone of the Scheme, the Hon’ble Prime Minister launched the physical distribution of Property Cards to about 1 lakh Property Owners of 763 villages of six Pilot Phase States (Maharashtra, Karnataka, Haryana, th Uttar Pradesh, Uttarakhand and Madhya Pradesh) on 11 October 2020. Meri Sampatti Mera Haq 12"
+          }
+        ]
+      },
+      "correct": true,
+      "page_in_top5": true,
+      "page_cited": true,
+      "stage_pages": {
+        "vector": [
+          12,
+          4,
+          11,
+          18,
+          10
+        ]
+      },
+      "seconds": 1.4611306000151671,
+      "usage": [
+        {
+          "model": "nvidia/nemotron-3.5-embed-1b",
+          "kind": "embedding",
+          "input": 27,
+          "output": null
+        },
+        {
+          "model": "gemini-3.5-flash-lite",
+          "kind": "generation",
+          "input": 1478,
+          "output": 26
+        }
+      ],
+      "rerank_score": null,
+      "error": null
+    },
+    {
+      "id": "Q10",
+      "question": "Which development plans benefit from high-resolution digital maps?",
+      "type": "text",
+      "expected_answer": "Gram Panchayat Development Plans (GPDP)",
+      "expected_page": 14,
+      "answer": {
+        "answer": "Gram Panchayat Development Plans (GPDP) [p.14]",
+        "found": true,
+        "citations": [
+          {
+            "source": "SVAMITVA reform booklet (May 2023).pdf",
+            "page": 14,
+            "quote": "India and the World. The SVAMITVA Scheme aims to address the root cause for disputes at local level. Sustainable Habitats Creation of High-resolution digital maps for better Gram Panchayat Development Plans (GPDP) leading to improvement across infrastructure like schools, community health centres, rivers, street light, roads etc. through efficient allocation of funds and increased accessibility. Economic Growth The key outcome is to help people monetize their property as a collateral. Furthermore, a boost to India’s economic growth through streamlining of Property tax, in States where it is levied leading to increase in investments and ease of doing business. Meri Sampatti Mera Haq 14"
+          }
+        ]
+      },
+      "correct": true,
+      "page_in_top5": true,
+      "page_cited": true,
+      "stage_pages": {
+        "vector": [
+          14,
+          14,
+          9,
+          20,
+          18
+        ]
+      },
+      "seconds": 1.5383136000018567,
+      "usage": [
+        {
+          "model": "nvidia/nemotron-3.5-embed-1b",
+          "kind": "embedding",
+          "input": 12,
+          "output": null
+        },
+        {
+          "model": "gemini-3.5-flash-lite",
+          "kind": "generation",
+          "input": 1627,
+          "output": 30
+        }
+      ],
+      "rerank_score": null,
+      "error": null
+    },
+    {
+      "id": "Q11",
+      "question": "In which month and year was the SVAMITVA expert committee formed?",
+      "type": "text",
+      "expected_answer": "February 2022",
+      "expected_page": 20,
+      "answer": {
+        "answer": "February 2022 [p.20]",
+        "found": true,
+        "citations": [
+          {
+            "source": "SVAMITVA reform booklet (May 2023).pdf",
+            "page": 20,
+            "quote": "Expert Committee Report on SVAMITVA Scheme The Report of Expert Committee on SVAMITVA Scheme was released Shri Sunil Kumar, Secretary, Ministry of Panchayati Raj during the National Conference on SVAMITVA Scheme and Rural Planning held on 3rd November, 2022 at Bhopal, Madhya Pradesh. It provides the guiding principles that States may adopt in order to realize the objectives of the SVAMITVA Scheme holistically. The report is available on svamitva.nic.in The Committee was formed in February 2022 under the Chairmanship of Sh B K Agarwal, Former Secretary to the Government of India and Former Chief Secretary, Government of Himachal Pradesh. It consisted of domain experts from Land Governance, Banking, Survey of India, NIC-GIS, State Revenue and Panchayati Raj Departments, Industry and"
+          }
+        ]
+      },
+      "correct": true,
+      "page_in_top5": true,
+      "page_cited": true,
+      "stage_pages": {
+        "vector": [
+          20,
+          20,
+          4,
+          22,
+          11
+        ]
+      },
+      "seconds": 2.3098589000001084,
+      "usage": [
+        {
+          "model": "nvidia/nemotron-3.5-embed-1b",
+          "kind": "embedding",
+          "input": 17,
+          "output": null
+        },
+        {
+          "model": "gemini-3.5-flash-lite",
+          "kind": "generation",
+          "input": 1045,
+          "output": 29
+        }
+      ],
+      "rerank_score": null,
+      "error": null
+    },
+    {
+      "id": "Q12",
+      "question": "What can beneficiaries do in that application?",
+      "type": "text",
+      "expected_answer": "View and download property cards",
+      "expected_page": 10,
+      "answer": {
+        "answer": "view and download the property card [p.10]",
+        "found": true,
+        "citations": [
+          {
+            "source": "SVAMITVA reform booklet (May 2023).pdf",
+            "page": 10,
+            "quote": "SVAMITVA is Leveraging Technology at Scale- Digi-Locker & Dashboard Property cards are now available in DigiLocker app. Beneficiaries can now view and download the property card through the DigiLocker App. Online Monitoring System - A centralized online monitoring and reporting dashboard for real-time progress monitoring of SVAMITVA implementation. SVAMITVA Dashboard Meri Sampatti Mera Haq 10"
+          }
+        ]
+      },
+      "correct": true,
+      "page_in_top5": true,
+      "page_cited": true,
+      "stage_pages": {
+        "vector": [
+          10,
+          14,
+          14,
+          5,
+          4
+        ]
+      },
+      "seconds": 3.541897200004314,
+      "usage": [
+        {
+          "model": "nvidia/nemotron-3.5-embed-1b",
+          "kind": "embedding",
+          "input": 10,
+          "output": null
+        },
+        {
+          "model": "gemini-3.5-flash-lite",
+          "kind": "generation",
+          "input": 1030,
+          "output": 29
+        }
+      ],
+      "rerank_score": null,
+      "error": null
+    },
+    {
+      "id": "Q13",
+      "question": "Before SVAMITVA, whom did rural property owners depend on for loans?",
+      "type": "table",
+      "expected_answer": "Money lenders",
+      "expected_page": 18,
+      "answer": {
+        "answer": "money lenders with exorbitant interest rates [p.18]",
+        "found": true,
+        "citations": [
+          {
+            "source": "SVAMITVA reform booklet (May 2023).pdf",
+            "page": 18,
+            "quote": "Rura l Land & Property: Before and After\nSVAMITVA\n\n | S. |  |  | Primary |  | Before SVAMITVA | After SVAMITVA |  | \n | No. |  |  | Objective |  |  |  |  | \n1 | 1 |  |  | Banks recognize |  | > Dependence on money lenders with exorbitant interest rates | > Banks amenable to provide loans as per standard practices |  | \n |  |  |  | proof of |  |  |  |  | \n |  |  |  | ownership for |  |  |  |  | \n |  |  |  | rural property |  |  |  |  | \n |  |  |  | owners |  |  |  |  | \n2 |  |  | Aiding survey infrastructure | Aiding survey |  | > Monitoring of works based on laborious ground-work |  | > Panchayats and | \n |  |  |  | infrastructure |  |  |  | Departments can plan | \n |  |  |  |  |  |  |  | their development | \n |  |  |  |  |  |  |  | easily | \n3 |  |  |  | Enabler for |  | > High disputes due to absence of property card with individuals | > Greater social security through title deeds updated using technology | > Greater social | \n |  |  |  | reduction in |  |  |  | security through title | \n |  |  |  | property related |  |  |  | deeds updated using | \n |  |  |  | disputes and |  |  |  | technology | \n |  |  |  | legal cases |  |  |  |  | \n4 |  |  | Enabler as determinant of property tax | Enabler as |  | > Low levels of property tax collection by several states |  | > Streamlined levy of | \n |  |  |  | determinant of |  |  |  | property taxes by | \n |  |  |  | property tax |  |  |  | Panchayats leading to | \n |  |  |  |  |  |  |  | empowerment of the | \n |  |  |  |  |  |  |  | villages | \n\n> Dependence on money\nlenders with exorbitant\ninterest rates\n\n> Banks amenable to\nprovide loans as per\nstandard practices\n\n> Monitoring of works\nbased on laborious\nground-work\n\n> High disputes due to\nabsence of property card\nwith individuals\n\n> Low levels of property\ntax collection by several\nstates"
+          }
+        ]
+      },
+      "correct": true,
+      "page_in_top5": true,
+      "page_cited": true,
+      "stage_pages": {
+        "vector": [
+          18,
+          5,
+          5,
+          4,
+          14
+        ]
+      },
+      "seconds": 4.345609500000137,
+      "usage": [
+        {
+          "model": "nvidia/nemotron-3.5-embed-1b",
+          "kind": "embedding",
+          "input": 18,
+          "output": null
+        },
+        {
+          "model": "gemini-3.5-flash-lite",
+          "kind": "generation",
+          "input": 1602,
+          "output": 29
+        }
+      ],
+      "rerank_score": null,
+      "error": null
+    },
+    {
+      "id": "Q14",
+      "question": "After SVAMITVA, which institutions were described as willing to provide loans under standard practices?",
+      "type": "table",
+      "expected_answer": "Banks",
+      "expected_page": 18,
+      "answer": {
+        "answer": "Banks [p.18]",
+        "found": true,
+        "citations": [
+          {
+            "source": "SVAMITVA reform booklet (May 2023).pdf",
+            "page": 18,
+            "quote": "Rura l Land & Property: Before and After\nSVAMITVA\n\n | S. |  |  | Primary |  | Before SVAMITVA | After SVAMITVA |  | \n | No. |  |  | Objective |  |  |  |  | \n1 | 1 |  |  | Banks recognize |  | > Dependence on money lenders with exorbitant interest rates | > Banks amenable to provide loans as per standard practices |  | \n |  |  |  | proof of |  |  |  |  | \n |  |  |  | ownership for |  |  |  |  | \n |  |  |  | rural property |  |  |  |  | \n |  |  |  | owners |  |  |  |  | \n2 |  |  | Aiding survey infrastructure | Aiding survey |  | > Monitoring of works based on laborious ground-work |  | > Panchayats and | \n |  |  |  | infrastructure |  |  |  | Departments can plan | \n |  |  |  |  |  |  |  | their development | \n |  |  |  |  |  |  |  | easily | \n3 |  |  |  | Enabler for |  | > High disputes due to absence of property card with individuals | > Greater social security through title deeds updated using technology | > Greater social | \n |  |  |  | reduction in |  |  |  | security through title | \n |  |  |  | property related |  |  |  | deeds updated using | \n |  |  |  | disputes and |  |  |  | technology | \n |  |  |  | legal cases |  |  |  |  | \n4 |  |  | Enabler as determinant of property tax | Enabler as |  | > Low levels of property tax collection by several states |  | > Streamlined levy of | \n |  |  |  | determinant of |  |  |  | property taxes by | \n |  |  |  | property tax |  |  |  | Panchayats leading to | \n |  |  |  |  |  |  |  | empowerment of the | \n |  |  |  |  |  |  |  | villages | \n\n> Dependence on money\nlenders with exorbitant\ninterest rates\n\n> Banks amenable to\nprovide loans as per\nstandard practices\n\n> Monitoring of works\nbased on laborious\nground-work\n\n> High disputes due to\nabsence of property card\nwith individuals\n\n> Low levels of property\ntax collection by several\nstates"
+          }
+        ]
+      },
+      "correct": true,
+      "page_in_top5": true,
+      "page_cited": true,
+      "stage_pages": {
+        "vector": [
+          18,
+          20,
+          20,
+          11,
+          22
+        ]
+      },
+      "seconds": 1.696419199986849,
+      "usage": [
+        {
+          "model": "nvidia/nemotron-3.5-embed-1b",
+          "kind": "embedding",
+          "input": 21,
+          "output": null
+        },
+        {
+          "model": "gemini-3.5-flash-lite",
+          "kind": "generation",
+          "input": 1531,
+          "output": 24
+        }
+      ],
+      "rerank_score": null,
+      "error": null
+    },
+    {
+      "id": "Q15",
+      "question": "Before SVAMITVA, what type of work was used to monitor works under the survey infrastructure objective?",
+      "type": "table",
+      "expected_answer": "Laborious ground-work",
+      "expected_page": 18,
+      "answer": {
+        "answer": "laborious ground-work [p.18]",
+        "found": true,
+        "citations": [
+          {
+            "source": "SVAMITVA reform booklet (May 2023).pdf",
+            "page": 18,
+            "quote": "Rura l Land & Property: Before and After\nSVAMITVA\n\n | S. |  |  | Primary |  | Before SVAMITVA | After SVAMITVA |  | \n | No. |  |  | Objective |  |  |  |  | \n1 | 1 |  |  | Banks recognize |  | > Dependence on money lenders with exorbitant interest rates | > Banks amenable to provide loans as per standard practices |  | \n |  |  |  | proof of |  |  |  |  | \n |  |  |  | ownership for |  |  |  |  | \n |  |  |  | rural property |  |  |  |  | \n |  |  |  | owners |  |  |  |  | \n2 |  |  | Aiding survey infrastructure | Aiding survey |  | > Monitoring of works based on laborious ground-work |  | > Panchayats and | \n |  |  |  | infrastructure |  |  |  | Departments can plan | \n |  |  |  |  |  |  |  | their development | \n |  |  |  |  |  |  |  | easily | \n3 |  |  |  | Enabler for |  | > High disputes due to absence of property card with individuals | > Greater social security through title deeds updated using technology | > Greater social | \n |  |  |  | reduction in |  |  |  | security through title | \n |  |  |  | property related |  |  |  | deeds updated using | \n |  |  |  | disputes and |  |  |  | technology | \n |  |  |  | legal cases |  |  |  |  | \n4 |  |  | Enabler as determinant of property tax | Enabler as |  | > Low levels of property tax collection by several states |  | > Streamlined levy of | \n |  |  |  | determinant of |  |  |  | property taxes by | \n |  |  |  | property tax |  |  |  | Panchayats leading to | \n |  |  |  |  |  |  |  | empowerment of the | \n |  |  |  |  |  |  |  | villages | \n\n> Dependence on money\nlenders with exorbitant\ninterest rates\n\n> Banks amenable to\nprovide loans as per\nstandard practices\n\n> Monitoring of works\nbased on laborious\nground-work\n\n> High disputes due to\nabsence of property card\nwith individuals\n\n> Low levels of property\ntax collection by several\nstates"
+          }
+        ]
+      },
+      "correct": true,
+      "page_in_top5": true,
+      "page_cited": true,
+      "stage_pages": {
+        "vector": [
+          18,
+          9,
+          4,
+          10,
+          11
+        ]
+      },
+      "seconds": 2.1087070999928983,
+      "usage": [
+        {
+          "model": "nvidia/nemotron-3.5-embed-1b",
+          "kind": "embedding",
+          "input": 23,
+          "output": null
+        },
+        {
+          "model": "gemini-3.5-flash-lite",
+          "kind": "generation",
+          "input": 1557,
+          "output": 28
+        }
+      ],
+      "rerank_score": null,
+      "error": null
+    },
+    {
+      "id": "Q16",
+      "question": "After SVAMITVA, who can plan their development more easily using survey infrastructure?",
+      "type": "table",
+      "expected_answer": "Panchayats and departments",
+      "expected_page": 18,
+      "answer": {
+        "answer": "Panchayats and Departments [p.18]",
+        "found": true,
+        "citations": [
+          {
+            "source": "SVAMITVA reform booklet (May 2023).pdf",
+            "page": 18,
+            "quote": "Rura l Land & Property: Before and After\nSVAMITVA\n\n | S. |  |  | Primary |  | Before SVAMITVA | After SVAMITVA |  | \n | No. |  |  | Objective |  |  |  |  | \n1 | 1 |  |  | Banks recognize |  | > Dependence on money lenders with exorbitant interest rates | > Banks amenable to provide loans as per standard practices |  | \n |  |  |  | proof of |  |  |  |  | \n |  |  |  | ownership for |  |  |  |  | \n |  |  |  | rural property |  |  |  |  | \n |  |  |  | owners |  |  |  |  | \n2 |  |  | Aiding survey infrastructure | Aiding survey |  | > Monitoring of works based on laborious ground-work |  | > Panchayats and | \n |  |  |  | infrastructure |  |  |  | Departments can plan | \n |  |  |  |  |  |  |  | their development | \n |  |  |  |  |  |  |  | easily | \n3 |  |  |  | Enabler for |  | > High disputes due to absence of property card with individuals | > Greater social security through title deeds updated using technology | > Greater social | \n |  |  |  | reduction in |  |  |  | security through title | \n |  |  |  | property related |  |  |  | deeds updated using | \n |  |  |  | disputes and |  |  |  | technology | \n |  |  |  | legal cases |  |  |  |  | \n4 |  |  | Enabler as determinant of property tax | Enabler as |  | > Low levels of property tax collection by several states |  | > Streamlined levy of | \n |  |  |  | determinant of |  |  |  | property taxes by | \n |  |  |  | property tax |  |  |  | Panchayats leading to | \n |  |  |  |  |  |  |  | empowerment of the | \n |  |  |  |  |  |  |  | villages | \n\n> Dependence on money\nlenders with exorbitant\ninterest rates\n\n> Banks amenable to\nprovide loans as per\nstandard practices\n\n> Monitoring of works\nbased on laborious\nground-work\n\n> High disputes due to\nabsence of property card\nwith individuals\n\n> Low levels of property\ntax collection by several\nstates"
+          }
+        ]
+      },
+      "correct": true,
+      "page_in_top5": true,
+      "page_cited": true,
+      "stage_pages": {
+        "vector": [
+          14,
+          18,
+          9,
+          20,
+          4
+        ]
+      },
+      "seconds": 1.9835644999984652,
+      "usage": [
+        {
+          "model": "nvidia/nemotron-3.5-embed-1b",
+          "kind": "embedding",
+          "input": 19,
+          "output": null
+        },
+        {
+          "model": "gemini-3.5-flash-lite",
+          "kind": "generation",
+          "input": 1638,
+          "output": 29
+        }
+      ],
+      "rerank_score": null,
+      "error": null
+    },
+    {
+      "id": "Q17",
+      "question": "What was missing from individuals before SVAMITVA that led to high property disputes?",
+      "type": "table",
+      "expected_answer": "Property cards",
+      "expected_page": 18,
+      "answer": {
+        "answer": "property card [p.18]",
+        "found": true,
+        "citations": [
+          {
+            "source": "SVAMITVA reform booklet (May 2023).pdf",
+            "page": 18,
+            "quote": "Rura l Land & Property: Before and After\nSVAMITVA\n\n | S. |  |  | Primary |  | Before SVAMITVA | After SVAMITVA |  | \n | No. |  |  | Objective |  |  |  |  | \n1 | 1 |  |  | Banks recognize |  | > Dependence on money lenders with exorbitant interest rates | > Banks amenable to provide loans as per standard practices |  | \n |  |  |  | proof of |  |  |  |  | \n |  |  |  | ownership for |  |  |  |  | \n |  |  |  | rural property |  |  |  |  | \n |  |  |  | owners |  |  |  |  | \n2 |  |  | Aiding survey infrastructure | Aiding survey |  | > Monitoring of works based on laborious ground-work |  | > Panchayats and | \n |  |  |  | infrastructure |  |  |  | Departments can plan | \n |  |  |  |  |  |  |  | their development | \n |  |  |  |  |  |  |  | easily | \n3 |  |  |  | Enabler for |  | > High disputes due to absence of property card with individuals | > Greater social security through title deeds updated using technology | > Greater social | \n |  |  |  | reduction in |  |  |  | security through title | \n |  |  |  | property related |  |  |  | deeds updated using | \n |  |  |  | disputes and |  |  |  | technology | \n |  |  |  | legal cases |  |  |  |  | \n4 |  |  | Enabler as determinant of property tax | Enabler as |  | > Low levels of property tax collection by several states |  | > Streamlined levy of | \n |  |  |  | determinant of |  |  |  | property taxes by | \n |  |  |  | property tax |  |  |  | Panchayats leading to | \n |  |  |  |  |  |  |  | empowerment of the | \n |  |  |  |  |  |  |  | villages | \n\n> Dependence on money\nlenders with exorbitant\ninterest rates\n\n> Banks amenable to\nprovide loans as per\nstandard practices\n\n> Monitoring of works\nbased on laborious\nground-work\n\n> High disputes due to\nabsence of property card\nwith individuals\n\n> Low levels of property\ntax collection by several\nstates"
+          }
+        ]
+      },
+      "correct": true,
+      "page_in_top5": true,
+      "page_cited": true,
+      "stage_pages": {
+        "vector": [
+          18,
+          14,
+          14,
+          5,
+          5
+        ]
+      },
+      "seconds": 5.689758699998492,
+      "usage": [
+        {
+          "model": "nvidia/nemotron-3.5-embed-1b",
+          "kind": "embedding",
+          "input": 19,
+          "output": null
+        },
+        {
+          "model": "gemini-3.5-flash-lite",
+          "kind": "generation",
+          "input": 1577,
+          "output": 25
+        }
+      ],
+      "rerank_score": null,
+      "error": null
+    },
+    {
+      "id": "Q18",
+      "question": "What tax is expected to be streamlined by Panchayats after SVAMITVA?",
+      "type": "table",
+      "expected_answer": "Property tax",
+      "expected_page": 18,
+      "answer": {
+        "answer": "Property tax [p.14] [p.18]",
+        "found": true,
+        "citations": [
+          {
+            "source": "SVAMITVA reform booklet (May 2023).pdf",
+            "page": 14,
+            "quote": "India and the World. The SVAMITVA Scheme aims to address the root cause for disputes at local level. Sustainable Habitats Creation of High-resolution digital maps for better Gram Panchayat Development Plans (GPDP) leading to improvement across infrastructure like schools, community health centres, rivers, street light, roads etc. through efficient allocation of funds and increased accessibility. Economic Growth The key outcome is to help people monetize their property as a collateral. Furthermore, a boost to India’s economic growth through streamlining of Property tax, in States where it is levied leading to increase in investments and ease of doing business. Meri Sampatti Mera Haq 14"
+          },
+          {
+            "source": "SVAMITVA reform booklet (May 2023).pdf",
+            "page": 18,
+            "quote": "Rura l Land & Property: Before and After\nSVAMITVA\n\n | S. |  |  | Primary |  | Before SVAMITVA | After SVAMITVA |  | \n | No. |  |  | Objective |  |  |  |  | \n1 | 1 |  |  | Banks recognize |  | > Dependence on money lenders with exorbitant interest rates | > Banks amenable to provide loans as per standard practices |  | \n |  |  |  | proof of |  |  |  |  | \n |  |  |  | ownership for |  |  |  |  | \n |  |  |  | rural property |  |  |  |  | \n |  |  |  | owners |  |  |  |  | \n2 |  |  | Aiding survey infrastructure | Aiding survey |  | > Monitoring of works based on laborious ground-work |  | > Panchayats and | \n |  |  |  | infrastructure |  |  |  | Departments can plan | \n |  |  |  |  |  |  |  | their development | \n |  |  |  |  |  |  |  | easily | \n3 |  |  |  | Enabler for |  | > High disputes due to absence of property card with individuals | > Greater social security through title deeds updated using technology | > Greater social | \n |  |  |  | reduction in |  |  |  | security through title | \n |  |  |  | property related |  |  |  | deeds updated using | \n |  |  |  | disputes and |  |  |  | technology | \n |  |  |  | legal cases |  |  |  |  | \n4 |  |  | Enabler as determinant of property tax | Enabler as |  | > Low levels of property tax collection by several states |  | > Streamlined levy of | \n |  |  |  | determinant of |  |  |  | property taxes by | \n |  |  |  | property tax |  |  |  | Panchayats leading to | \n |  |  |  |  |  |  |  | empowerment of the | \n |  |  |  |  |  |  |  | villages | \n\n> Dependence on money\nlenders with exorbitant\ninterest rates\n\n> Banks amenable to\nprovide loans as per\nstandard practices\n\n> Monitoring of works\nbased on laborious\nground-work\n\n> High disputes due to\nabsence of property card\nwith individuals\n\n> Low levels of property\ntax collection by several\nstates"
+          }
+        ]
+      },
+      "correct": true,
+      "page_in_top5": true,
+      "page_cited": true,
+      "stage_pages": {
+        "vector": [
+          14,
+          18,
+          20,
+          4,
+          20
+        ]
+      },
+      "seconds": 3.7397998999949777,
+      "usage": [
+        {
+          "model": "nvidia/nemotron-3.5-embed-1b",
+          "kind": "embedding",
+          "input": 21,
+          "output": null
+        },
+        {
+          "model": "gemini-3.5-flash-lite",
+          "kind": "generation",
+          "input": 1636,
+          "output": 28
+        }
+      ],
+      "rerank_score": null,
+      "error": null
+    },
+    {
+      "id": "Q19",
+      "question": "How many drone teams does the booklet describe for covering the country?",
+      "type": "scan",
+      "expected_answer": "More than 400",
+      "expected_page": 9,
+      "answer": {
+        "answer": "400+ Drone Teams [p.9]",
+        "found": true,
+        "citations": [
+          {
+            "source": "SVAMITVA reform booklet (May 2023).pdf",
+            "page": 9,
+            "quote": "SVAMITVA is Leveraging Technology at Scale- CORS & Drones Survey grade drones along With Continuous Operating Referencing System (CORS) network to quickly create high-resolution maps. The high-resolution images enable easy recognition of own plots' dimensions. A total of 400+ Drone Teams employing approx. 2000 skilled manpower to cover the entire country. High quality Survey Grade UAVs/Drones enable generation of maps on a scale of 1:500 with an accuracy of +/- 5 cms. Creation of Public Infrastructure of 567 CORS stations, i.e. a geo-positioning infrastructure, which can be used to replace the chain surveys practiced in several States This will also have spill over benefits for all departments in the estimation and checking of public works. Meri Sampatti Mera Haq"
+          }
+        ]
+      },
+      "correct": true,
+      "page_in_top5": true,
+      "page_cited": true,
+      "stage_pages": {
+        "vector": [
+          9,
+          11,
+          4,
+          5,
+          20
+        ]
+      },
+      "seconds": 1.9851921000081347,
+      "usage": [
+        {
+          "model": "nvidia/nemotron-3.5-embed-1b",
+          "kind": "embedding",
+          "input": 16,
+          "output": null
+        },
+        {
+          "model": "openai/gpt-oss-20b",
+          "kind": "generation",
+          "input": 1139,
+          "output": 99
+        }
+      ],
+      "rerank_score": null,
+      "error": null
+    },
+    {
+      "id": "Q20",
+      "question": "Approximately how many skilled people are employed by the drone teams?",
+      "type": "scan",
+      "expected_answer": "2,000",
+      "expected_page": 9,
+      "answer": {
+        "answer": "approx. 2000 skilled manpower [p.9]",
+        "found": true,
+        "citations": [
+          {
+            "source": "SVAMITVA reform booklet (May 2023).pdf",
+            "page": 9,
+            "quote": "SVAMITVA is Leveraging Technology at Scale- CORS & Drones Survey grade drones along With Continuous Operating Referencing System (CORS) network to quickly create high-resolution maps. The high-resolution images enable easy recognition of own plots' dimensions. A total of 400+ Drone Teams employing approx. 2000 skilled manpower to cover the entire country. High quality Survey Grade UAVs/Drones enable generation of maps on a scale of 1:500 with an accuracy of +/- 5 cms. Creation of Public Infrastructure of 567 CORS stations, i.e. a geo-positioning infrastructure, which can be used to replace the chain surveys practiced in several States This will also have spill over benefits for all departments in the estimation and checking of public works. Meri Sampatti Mera Haq"
+          }
+        ]
+      },
+      "correct": true,
+      "page_in_top5": true,
+      "page_cited": true,
+      "stage_pages": {
+        "vector": [
+          9,
+          11,
+          4,
+          5,
+          18
+        ]
+      },
+      "seconds": 1.7006364999979269,
+      "usage": [
+        {
+          "model": "nvidia/nemotron-3.5-embed-1b",
+          "kind": "embedding",
+          "input": 14,
+          "output": null
+        },
+        {
+          "model": "gemini-3.5-flash-lite",
+          "kind": "generation",
+          "input": 1604,
+          "output": 32
+        }
+      ],
+      "rerank_score": null,
+      "error": null
+    },
+    {
+      "id": "Q21",
+      "question": "What map scale can survey-grade UAVs generate?",
+      "type": "scan",
+      "expected_answer": "1:500",
+      "expected_page": 9,
+      "answer": {
+        "answer": "1:500 [p.9]",
+        "found": true,
+        "citations": [
+          {
+            "source": "SVAMITVA reform booklet (May 2023).pdf",
+            "page": 9,
+            "quote": "SVAMITVA is Leveraging Technology at Scale- CORS & Drones Survey grade drones along With Continuous Operating Referencing System (CORS) network to quickly create high-resolution maps. The high-resolution images enable easy recognition of own plots' dimensions. A total of 400+ Drone Teams employing approx. 2000 skilled manpower to cover the entire country. High quality Survey Grade UAVs/Drones enable generation of maps on a scale of 1:500 with an accuracy of +/- 5 cms. Creation of Public Infrastructure of 567 CORS stations, i.e. a geo-positioning infrastructure, which can be used to replace the chain surveys practiced in several States This will also have spill over benefits for all departments in the estimation and checking of public works. Meri Sampatti Mera Haq"
+          }
+        ]
+      },
+      "correct": true,
+      "page_in_top5": true,
+      "page_cited": true,
+      "stage_pages": {
+        "vector": [
+          9,
+          4,
+          11,
+          18,
+          14
+        ]
+      },
+      "seconds": 1.5731958000105806,
+      "usage": [
+        {
+          "model": "nvidia/nemotron-3.5-embed-1b",
+          "kind": "embedding",
+          "input": 13,
+          "output": null
+        },
+        {
+          "model": "gemini-3.5-flash-lite",
+          "kind": "generation",
+          "input": 1610,
+          "output": 28
+        }
+      ],
+      "rerank_score": null,
+      "error": null
+    },
+    {
+      "id": "Q22",
+      "question": "What accuracy in centimetres is stated for survey-grade drone maps?",
+      "type": "scan",
+      "expected_answer": "±5 cm",
+      "expected_page": 9,
+      "answer": {
+        "answer": "+/- 5 cms [p.9]",
+        "found": true,
+        "citations": [
+          {
+            "source": "SVAMITVA reform booklet (May 2023).pdf",
+            "page": 9,
+            "quote": "SVAMITVA is Leveraging Technology at Scale- CORS & Drones Survey grade drones along With Continuous Operating Referencing System (CORS) network to quickly create high-resolution maps. The high-resolution images enable easy recognition of own plots' dimensions. A total of 400+ Drone Teams employing approx. 2000 skilled manpower to cover the entire country. High quality Survey Grade UAVs/Drones enable generation of maps on a scale of 1:500 with an accuracy of +/- 5 cms. Creation of Public Infrastructure of 567 CORS stations, i.e. a geo-positioning infrastructure, which can be used to replace the chain surveys practiced in several States This will also have spill over benefits for all departments in the estimation and checking of public works. Meri Sampatti Mera Haq"
+          }
+        ]
+      },
+      "correct": true,
+      "page_in_top5": true,
+      "page_cited": true,
+      "stage_pages": {
+        "vector": [
+          9,
+          4,
+          11,
+          18,
+          20
+        ]
+      },
+      "seconds": 1.7777629000047455,
+      "usage": [
+        {
+          "model": "nvidia/nemotron-3.5-embed-1b",
+          "kind": "embedding",
+          "input": 15,
+          "output": null
+        },
+        {
+          "model": "openai/gpt-oss-20b",
+          "kind": "generation",
+          "input": 1617,
+          "output": 81
+        }
+      ],
+      "rerank_score": null,
+      "error": null
+    },
+    {
+      "id": "Q23",
+      "question": "How many CORS stations are described as public infrastructure in the booklet?",
+      "type": "scan",
+      "expected_answer": "567",
+      "expected_page": 9,
+      "answer": {
+        "answer": "567 [p.9]",
+        "found": true,
+        "citations": [
+          {
+            "source": "SVAMITVA reform booklet (May 2023).pdf",
+            "page": 9,
+            "quote": "SVAMITVA is Leveraging Technology at Scale- CORS & Drones Survey grade drones along With Continuous Operating Referencing System (CORS) network to quickly create high-resolution maps. The high-resolution images enable easy recognition of own plots' dimensions. A total of 400+ Drone Teams employing approx. 2000 skilled manpower to cover the entire country. High quality Survey Grade UAVs/Drones enable generation of maps on a scale of 1:500 with an accuracy of +/- 5 cms. Creation of Public Infrastructure of 567 CORS stations, i.e. a geo-positioning infrastructure, which can be used to replace the chain surveys practiced in several States This will also have spill over benefits for all departments in the estimation and checking of public works. Meri Sampatti Mera Haq"
+          }
+        ]
+      },
+      "correct": true,
+      "page_in_top5": true,
+      "page_cited": true,
+      "stage_pages": {
+        "vector": [
+          9,
+          11,
+          12,
+          4,
+          14
+        ]
+      },
+      "seconds": 1.2397123000118881,
+      "usage": [
+        {
+          "model": "nvidia/nemotron-3.5-embed-1b",
+          "kind": "embedding",
+          "input": 17,
+          "output": null
+        },
+        {
+          "model": "openai/gpt-oss-20b",
+          "kind": "generation",
+          "input": 1094,
+          "output": 82
+        }
+      ],
+      "rerank_score": null,
+      "error": null
+    },
+    {
+      "id": "Q24",
+      "question": "What traditional surveying method can the CORS infrastructure replace?",
+      "type": "scan",
+      "expected_answer": "Chain surveys",
+      "expected_page": 9,
+      "answer": {
+        "answer": "chain surveys [p.9]",
+        "found": true,
+        "citations": [
+          {
+            "source": "SVAMITVA reform booklet (May 2023).pdf",
+            "page": 9,
+            "quote": "SVAMITVA is Leveraging Technology at Scale- CORS & Drones Survey grade drones along With Continuous Operating Referencing System (CORS) network to quickly create high-resolution maps. The high-resolution images enable easy recognition of own plots' dimensions. A total of 400+ Drone Teams employing approx. 2000 skilled manpower to cover the entire country. High quality Survey Grade UAVs/Drones enable generation of maps on a scale of 1:500 with an accuracy of +/- 5 cms. Creation of Public Infrastructure of 567 CORS stations, i.e. a geo-positioning infrastructure, which can be used to replace the chain surveys practiced in several States This will also have spill over benefits for all departments in the estimation and checking of public works. Meri Sampatti Mera Haq"
+          }
+        ]
+      },
+      "correct": true,
+      "page_in_top5": true,
+      "page_cited": true,
+      "stage_pages": {
+        "vector": [
+          9,
+          4,
+          18,
+          5,
+          14
+        ]
+      },
+      "seconds": 1.926149799997802,
+      "usage": [
+        {
+          "model": "nvidia/nemotron-3.5-embed-1b",
+          "kind": "embedding",
+          "input": 14,
+          "output": null
+        },
+        {
+          "model": "gemini-3.5-flash-lite",
+          "kind": "generation",
+          "input": 1657,
+          "output": 25
+        }
+      ],
+      "rerank_score": null,
+      "error": null
+    },
+    {
+      "id": "Q25",
+      "question": "What exact battery capacity in milliamp-hours is specified for the survey drones?",
+      "type": "unanswerable",
+      "expected_answer": "I don't know",
+      "expected_page": null,
+      "answer": {
+        "answer": "I don't know. I could not find this in the document.",
+        "found": false,
+        "citations": []
+      },
+      "correct": true,
+      "page_in_top5": false,
+      "page_cited": false,
+      "stage_pages": {
+        "vector": [
+          9,
+          4,
+          11,
+          18,
+          5
+        ]
+      },
+      "seconds": 4.674699100010912,
+      "usage": [
+        {
+          "model": "nvidia/nemotron-3.5-embed-1b",
+          "kind": "embedding",
+          "input": 18,
+          "output": null
+        },
+        {
+          "model": "gemini-3.5-flash-lite",
+          "kind": "generation",
+          "input": 1608,
+          "output": 26
+        }
+      ],
+      "rerank_score": null,
+      "error": null
+    },
+    {
+      "id": "Q26",
+      "question": "What is the exact registration fee for a property card in Tamil Nadu in rupees?",
+      "type": "unanswerable",
+      "expected_answer": "I don't know",
+      "expected_page": null,
+      "answer": {
+        "answer": "I don't know. I could not find this in the document.",
+        "found": false,
+        "citations": []
+      },
+      "correct": true,
+      "page_in_top5": false,
+      "page_cited": false,
+      "stage_pages": {
+        "vector": [
+          12,
+          18,
+          4,
+          14,
+          20
+        ]
+      },
+      "seconds": 1.487773400003789,
+      "usage": [
+        {
+          "model": "nvidia/nemotron-3.5-embed-1b",
+          "kind": "embedding",
+          "input": 20,
+          "output": null
+        },
+        {
+          "model": "gemini-3.5-flash-lite",
+          "kind": "generation",
+          "input": 1553,
+          "output": 21
+        }
+      ],
+      "rerank_score": null,
+      "error": null
+    },
+    {
+      "id": "Q27",
+      "question": "Which Python version was used to build the SVAMITVA monitoring dashboard?",
+      "type": "unanswerable",
+      "expected_answer": "I don't know",
+      "expected_page": null,
+      "answer": {
+        "answer": "I don't know. I could not find this in the document.",
+        "found": false,
+        "citations": []
+      },
+      "correct": true,
+      "page_in_top5": false,
+      "page_cited": false,
+      "stage_pages": {
+        "vector": [
+          10,
+          4,
+          20,
+          14,
+          20
+        ]
+      },
+      "seconds": 3.420290699999896,
+      "usage": [
+        {
+          "model": "nvidia/nemotron-3.5-embed-1b",
+          "kind": "embedding",
+          "input": 17,
+          "output": null
+        },
+        {
+          "model": "gemini-3.5-flash-lite",
+          "kind": "generation",
+          "input": 1084,
+          "output": 21
+        }
+      ],
+      "rerank_score": null,
+      "error": null
+    },
+    {
+      "id": "Q28",
+      "question": "What is the serial number of the first CORS receiver installed under SVAMITVA?",
+      "type": "unanswerable",
+      "expected_answer": "I don't know",
+      "expected_page": null,
+      "answer": {
+        "answer": "I don't know. I could not find this in the document.",
+        "found": false,
+        "citations": []
+      },
+      "correct": true,
+      "page_in_top5": false,
+      "page_cited": false,
+      "stage_pages": {
+        "vector": [
+          9,
+          4,
+          10,
+          11,
+          14
+        ]
+      },
+      "seconds": 2.1747941999929026,
+      "usage": [
+        {
+          "model": "nvidia/nemotron-3.5-embed-1b",
+          "kind": "embedding",
+          "input": 20,
+          "output": null
+        },
+        {
+          "model": "gemini-3.5-flash-lite",
+          "kind": "generation",
+          "input": 1045,
+          "output": 21
+        }
+      ],
+      "rerank_score": null,
+      "error": null
+    },
+    {
+      "id": "Q29",
+      "question": "What is the official password of the SVAMITVA dashboard?",
+      "type": "unanswerable",
+      "expected_answer": "I don't know",
+      "expected_page": null,
+      "answer": {
+        "answer": "I don't know. I could not find this in the document.",
+        "found": false,
+        "citations": []
+      },
+      "correct": true,
+      "page_in_top5": false,
+      "page_cited": false,
+      "stage_pages": {
+        "vector": [
+          10,
+          22,
+          4,
+          20,
+          20
+        ]
+      },
+      "seconds": 1.7767817999992985,
+      "usage": [
+        {
+          "model": "nvidia/nemotron-3.5-embed-1b",
+          "kind": "embedding",
+          "input": 15,
+          "output": null
+        },
+        {
+          "model": "gemini-3.5-flash-lite",
+          "kind": "generation",
+          "input": 1056,
+          "output": 26
+        }
+      ],
+      "rerank_score": null,
+      "error": null
+    },
+    {
+      "id": "Q30",
+      "question": "What exact brand and model of laptop is issued to each drone operator?",
+      "type": "unanswerable",
+      "expected_answer": "I don't know",
+      "expected_page": null,
+      "answer": {
+        "answer": "I don't know. I could not find this in the document.",
+        "found": false,
+        "citations": []
+      },
+      "correct": true,
+      "page_in_top5": false,
+      "page_cited": false,
+      "stage_pages": {
+        "vector": [
+          9,
+          4,
+          12,
+          11,
+          10
+        ]
+      },
+      "seconds": 1.3940238000068348,
+      "usage": [
+        {
+          "model": "nvidia/nemotron-3.5-embed-1b",
+          "kind": "embedding",
+          "input": 16,
+          "output": null
+        },
+        {
+          "model": "gemini-3.5-flash-lite",
+          "kind": "generation",
+          "input": 1001,
+          "output": 26
+        }
+      ],
+      "rerank_score": null,
+      "error": null
+    }
+  ],
+  "improved": [
+    {
+      "id": "Q01",
+      "question": "When was the pilot phase of the SVAMITVA scheme launched?",
+      "type": "text",
+      "expected_answer": "24 April 2020",
+      "expected_page": 4,
+      "answer": {
+        "answer": "24th April 2020 [p.4]",
+        "found": true,
+        "citations": [
+          {
+            "source": "SVAMITVA reform booklet (May 2023).pdf",
+            "page": 4,
+            "quote": "Introduction SVAMITVA (Survey of Villages and Mapping with Improvised Technology in Village Areas) has been envisioned as a Central Sector Scheme to provide an integrated inhabited(abadi) property ownership solution for rural India. The Pilot Phase of the Scheme was launched by the Hon'ble Prime Minister on 24th April 2020 on the occasion of the National Panchayati Raj Day. The demarcation of rural inhabited land is done using Drone Surveying technology with the collaborative efforts of the Ministry of Panchayati Raj, Survey of India, National Informatics Centre (NIC), State Revenue Departments and State Panchayati Raj Departments. This will provide the ‘record of rights’ to village household owners in the form of Property Cards/Title Deeds. Meri Sampatti Mera Haq 4"
+          }
+        ]
+      },
+      "correct": true,
+      "page_in_top5": true,
+      "page_cited": true,
+      "stage_pages": {
+        "vector": [
+          4,
+          12,
+          20,
+          22,
+          11
+        ],
+        "hybrid": [
+          4,
+          12,
+          20,
+          11,
+          22
+        ],
+        "reranked": [
+          4,
+          12,
+          22,
+          20,
+          11
+        ]
+      },
+      "seconds": 2.2556492000003345,
+      "usage": [
+        {
+          "model": "nvidia/nemotron-3.5-embed-1b",
+          "kind": "embedding",
+          "input": 16,
+          "output": null
+        },
+        {
+          "model": "nvidia/nemotron-3.5-rerank-1b",
+          "kind": "reranking",
+          "input": 2832,
+          "output": null
+        },
+        {
+          "model": "gemini-3.5-flash-lite",
+          "kind": "generation",
+          "input": 1015,
+          "output": 32
+        }
+      ],
+      "rerank_score": -3.2877653,
+      "error": null
+    },
+    {
+      "id": "Q02",
+      "question": "What type of government scheme is SVAMITVA?",
+      "type": "text",
+      "expected_answer": "Central Sector Scheme",
+      "expected_page": 4,
+      "answer": {
+        "answer": "Central Sector Scheme [p.4]",
+        "found": true,
+        "citations": [
+          {
+            "source": "SVAMITVA reform booklet (May 2023).pdf",
+            "page": 4,
+            "quote": "Introduction SVAMITVA (Survey of Villages and Mapping with Improvised Technology in Village Areas) has been envisioned as a Central Sector Scheme to provide an integrated inhabited(abadi) property ownership solution for rural India. The Pilot Phase of the Scheme was launched by the Hon'ble Prime Minister on 24th April 2020 on the occasion of the National Panchayati Raj Day. The demarcation of rural inhabited land is done using Drone Surveying technology with the collaborative efforts of the Ministry of Panchayati Raj, Survey of India, National Informatics Centre (NIC), State Revenue Departments and State Panchayati Raj Departments. This will provide the ‘record of rights’ to village household owners in the form of Property Cards/Title Deeds. Meri Sampatti Mera Haq 4"
+          }
+        ]
+      },
+      "correct": true,
+      "page_in_top5": true,
+      "page_cited": true,
+      "stage_pages": {
+        "vector": [
+          4,
+          14,
+          20,
+          11,
+          14
+        ],
+        "hybrid": [
+          20,
+          14,
+          4,
+          20,
+          22
+        ],
+        "reranked": [
+          4,
+          14,
+          20,
+          14,
+          11
+        ]
+      },
+      "seconds": 5.624138699989999,
+      "usage": [
+        {
+          "model": "nvidia/nemotron-3.5-embed-1b",
+          "kind": "embedding",
+          "input": 13,
+          "output": null
+        },
+        {
+          "model": "nvidia/nemotron-3.5-rerank-1b",
+          "kind": "reranking",
+          "input": 2793,
+          "output": null
+        },
+        {
+          "model": "gemini-3.5-flash-lite",
+          "kind": "generation",
+          "input": 1100,
+          "output": 26
+        }
+      ],
+      "rerank_score": -3.3673968,
+      "error": null
+    },
+    {
+      "id": "Q03",
+      "question": "What technology is used to demarcate rural inhabited land?",
+      "type": "text",
+      "expected_answer": "Drone surveying",
+      "expected_page": 4,
+      "answer": {
+        "answer": "Drone Surveying technology [p.4]",
+        "found": true,
+        "citations": [
+          {
+            "source": "SVAMITVA reform booklet (May 2023).pdf",
+            "page": 4,
+            "quote": "Introduction SVAMITVA (Survey of Villages and Mapping with Improvised Technology in Village Areas) has been envisioned as a Central Sector Scheme to provide an integrated inhabited(abadi) property ownership solution for rural India. The Pilot Phase of the Scheme was launched by the Hon'ble Prime Minister on 24th April 2020 on the occasion of the National Panchayati Raj Day. The demarcation of rural inhabited land is done using Drone Surveying technology with the collaborative efforts of the Ministry of Panchayati Raj, Survey of India, National Informatics Centre (NIC), State Revenue Departments and State Panchayati Raj Departments. This will provide the ‘record of rights’ to village household owners in the form of Property Cards/Title Deeds. Meri Sampatti Mera Haq 4"
+          }
+        ]
+      },
+      "correct": true,
+      "page_in_top5": true,
+      "page_cited": true,
+      "stage_pages": {
+        "vector": [
+          4,
+          5,
+          5,
+          18,
+          14
+        ],
+        "hybrid": [
+          4,
+          5,
+          5,
+          9,
+          18
+        ],
+        "reranked": [
+          4,
+          14,
+          5,
+          5,
+          18
+        ]
+      },
+      "seconds": 4.842558400006965,
+      "usage": [
+        {
+          "model": "nvidia/nemotron-3.5-embed-1b",
+          "kind": "embedding",
+          "input": 13,
+          "output": null
+        },
+        {
+          "model": "nvidia/nemotron-3.5-rerank-1b",
+          "kind": "reranking",
+          "input": 2793,
+          "output": null
+        },
+        {
+          "model": "gemini-3.5-flash-lite",
+          "kind": "generation",
+          "input": 1597,
+          "output": 27
+        }
+      ],
+      "rerank_score": -3.379921,
+      "error": null
+    },
+    {
+      "id": "Q04",
+      "question": "What form of ownership document is provided to village household owners?",
+      "type": "text",
+      "expected_answer": "Property cards or title deeds",
+      "expected_page": 4,
+      "answer": {
+        "answer": "Property Cards/Title Deeds [p.4]",
+        "found": true,
+        "citations": [
+          {
+            "source": "SVAMITVA reform booklet (May 2023).pdf",
+            "page": 4,
+            "quote": "Introduction SVAMITVA (Survey of Villages and Mapping with Improvised Technology in Village Areas) has been envisioned as a Central Sector Scheme to provide an integrated inhabited(abadi) property ownership solution for rural India. The Pilot Phase of the Scheme was launched by the Hon'ble Prime Minister on 24th April 2020 on the occasion of the National Panchayati Raj Day. The demarcation of rural inhabited land is done using Drone Surveying technology with the collaborative efforts of the Ministry of Panchayati Raj, Survey of India, National Informatics Centre (NIC), State Revenue Departments and State Panchayati Raj Departments. This will provide the ‘record of rights’ to village household owners in the form of Property Cards/Title Deeds. Meri Sampatti Mera Haq 4"
+          }
+        ]
+      },
+      "correct": true,
+      "page_in_top5": true,
+      "page_cited": true,
+      "stage_pages": {
+        "vector": [
+          4,
+          5,
+          5,
+          12,
+          18
+        ],
+        "hybrid": [
+          4,
+          5,
+          5,
+          18,
+          12
+        ],
+        "reranked": [
+          4,
+          5,
+          12,
+          5,
+          18
+        ]
+      },
+      "seconds": 2.2874741999985417,
+      "usage": [
+        {
+          "model": "nvidia/nemotron-3.5-embed-1b",
+          "kind": "embedding",
+          "input": 14,
+          "output": null
+        },
+        {
+          "model": "nvidia/nemotron-3.5-rerank-1b",
+          "kind": "reranking",
+          "input": 2806,
+          "output": null
+        },
+        {
+          "model": "gemini-3.5-flash-lite",
+          "kind": "generation",
+          "input": 1536,
+          "output": 28
+        }
+      ],
+      "rerank_score": -3.4406557,
+      "error": null
+    },
+    {
+      "id": "Q05",
+      "question": "Before SVAMITVA, government surveys of rural land were mainly restricted to what kind of land?",
+      "type": "text",
+      "expected_answer": "Agricultural land",
+      "expected_page": 5,
+      "answer": {
+        "answer": "agricultural land [p.5]",
+        "found": true,
+        "citations": [
+          {
+            "source": "SVAMITVA reform booklet (May 2023).pdf",
+            "page": 5,
+            "quote": "Need for Reform Since independence, government surveys of rural land have been restricted to agricultural land. In several states the inhabited areas of villages – known as “abadi” land in Uttar Pradesh and Madhya Pradesh, ”lal dora” land in Punjab and Haryana, “gaothan” land in Maharashtra and Gujarat, among others – have largely remained out of the purview of such surveys. As a result, many village communities across India do not possess record of rights, and their claim of ownership over land in “abadi” area depends largely on their actual possession of the property. In the absence of a legal document, the owners of the properties in the rural areas are not able to utilize their own property as a"
+          }
+        ]
+      },
+      "correct": true,
+      "page_in_top5": true,
+      "page_cited": true,
+      "stage_pages": {
+        "vector": [
+          5,
+          18,
+          4,
+          14,
+          11
+        ],
+        "hybrid": [
+          5,
+          18,
+          20,
+          4,
+          20
+        ],
+        "reranked": [
+          5,
+          4,
+          18,
+          14,
+          9
+        ]
+      },
+      "seconds": 1.753284899998107,
+      "usage": [
+        {
+          "model": "nvidia/nemotron-3.5-embed-1b",
+          "kind": "embedding",
+          "input": 22,
+          "output": null
+        },
+        {
+          "model": "nvidia/nemotron-3.5-rerank-1b",
+          "kind": "reranking",
+          "input": 2910,
+          "output": null
+        },
+        {
+          "model": "gemini-3.5-flash-lite",
+          "kind": "generation",
+          "input": 1688,
+          "output": 25
+        }
+      ],
+      "rerank_score": -3.2971923,
+      "error": null
+    },
+    {
+      "id": "Q06",
+      "question": "What are rural inhabited areas called in Punjab and Haryana?",
+      "type": "text",
+      "expected_answer": "Lal dora",
+      "expected_page": 5,
+      "answer": {
+        "answer": "lal dora [p.5]",
+        "found": true,
+        "citations": [
+          {
+            "source": "SVAMITVA reform booklet (May 2023).pdf",
+            "page": 5,
+            "quote": "Need for Reform Since independence, government surveys of rural land have been restricted to agricultural land. In several states the inhabited areas of villages – known as “abadi” land in Uttar Pradesh and Madhya Pradesh, ”lal dora” land in Punjab and Haryana, “gaothan” land in Maharashtra and Gujarat, among others – have largely remained out of the purview of such surveys. As a result, many village communities across India do not possess record of rights, and their claim of ownership over land in “abadi” area depends largely on their actual possession of the property. In the absence of a legal document, the owners of the properties in the rural areas are not able to utilize their own property as a"
+          }
+        ]
+      },
+      "correct": true,
+      "page_in_top5": true,
+      "page_cited": true,
+      "stage_pages": {
+        "vector": [
+          5,
+          4,
+          14,
+          5,
+          14
+        ],
+        "hybrid": [
+          5,
+          4,
+          5,
+          14,
+          12
+        ],
+        "reranked": [
+          5,
+          4,
+          14,
+          14,
+          11
+        ]
+      },
+      "seconds": 1.7294137999997474,
+      "usage": [
+        {
+          "model": "nvidia/nemotron-3.5-embed-1b",
+          "kind": "embedding",
+          "input": 15,
+          "output": null
+        },
+        {
+          "model": "nvidia/nemotron-3.5-rerank-1b",
+          "kind": "reranking",
+          "input": 2819,
+          "output": null
+        },
+        {
+          "model": "gemini-3.5-flash-lite",
+          "kind": "generation",
+          "input": 1073,
+          "output": 25
+        }
+      ],
+      "rerank_score": -3.472571,
+      "error": null
+    },
+    {
+      "id": "Q07",
+      "question": "What application allows beneficiaries to access property cards?",
+      "type": "text",
+      "expected_answer": "DigiLocker",
+      "expected_page": 10,
+      "answer": {
+        "answer": "DigiLocker App [p.10]",
+        "found": true,
+        "citations": [
+          {
+            "source": "SVAMITVA reform booklet (May 2023).pdf",
+            "page": 10,
+            "quote": "SVAMITVA is Leveraging Technology at Scale- Digi-Locker & Dashboard Property cards are now available in DigiLocker app. Beneficiaries can now view and download the property card through the DigiLocker App. Online Monitoring System - A centralized online monitoring and reporting dashboard for real-time progress monitoring of SVAMITVA implementation. SVAMITVA Dashboard Meri Sampatti Mera Haq 10"
+          }
+        ]
+      },
+      "correct": true,
+      "page_in_top5": true,
+      "page_cited": true,
+      "stage_pages": {
+        "vector": [
+          10,
+          12,
+          14,
+          18,
+          4
+        ],
+        "hybrid": [
+          10,
+          12,
+          14,
+          18,
+          4
+        ],
+        "reranked": [
+          10,
+          12,
+          4,
+          5,
+          20
+        ]
+      },
+      "seconds": 2.2569867999845883,
+      "usage": [
+        {
+          "model": "nvidia/nemotron-3.5-embed-1b",
+          "kind": "embedding",
+          "input": 11,
+          "output": null
+        },
+        {
+          "model": "nvidia/nemotron-3.5-rerank-1b",
+          "kind": "reranking",
+          "input": 2767,
+          "output": null
+        },
+        {
+          "model": "gemini-3.5-flash-lite",
+          "kind": "generation",
+          "input": 957,
+          "output": 28
+        }
+      ],
+      "rerank_score": -3.4680657,
+      "error": null
+    },
+    {
+      "id": "Q08",
+      "question": "How many states and union territories had signed an MoU, according to the booklet coverage section?",
+      "type": "text",
+      "expected_answer": "31",
+      "expected_page": 11,
+      "answer": {
+        "answer": "31 [p.11]",
+        "found": true,
+        "citations": [
+          {
+            "source": "SVAMITVA reform booklet (May 2023).pdf",
+            "page": 11,
+            "quote": "Coverage MoU signed with 31 States and UTs for implementation of SVAMITVA Scheme. Nearl y 2.38 lakh villages covered till 31st March 2023 and remaining villages planned to be covered with drone survey by March 2024. Broad Activities of the Scheme Include Meri Sampatti Mera Haq 11"
+          }
+        ]
+      },
+      "correct": true,
+      "page_in_top5": true,
+      "page_cited": true,
+      "stage_pages": {
+        "vector": [
+          11,
+          22,
+          12,
+          5,
+          20
+        ],
+        "hybrid": [
+          11,
+          5,
+          12,
+          4,
+          22
+        ],
+        "reranked": [
+          11,
+          22,
+          12,
+          5,
+          4
+        ]
+      },
+      "seconds": 4.385172700000112,
+      "usage": [
+        {
+          "model": "nvidia/nemotron-3.5-embed-1b",
+          "kind": "embedding",
+          "input": 22,
+          "output": null
+        },
+        {
+          "model": "nvidia/nemotron-3.5-rerank-1b",
+          "kind": "reranking",
+          "input": 2910,
+          "output": null
+        },
+        {
+          "model": "gemini-3.5-flash-lite",
+          "kind": "generation",
+          "input": 992,
+          "output": 25
+        }
+      ],
+      "rerank_score": -3.410176,
+      "error": null
+    },
+    {
+      "id": "Q09",
+      "question": "How many villages were included in the first milestone of physical property-card distribution on 11 October 2020?",
+      "type": "text",
+      "expected_answer": "763",
+      "expected_page": 12,
+      "answer": {
+        "answer": "763 [p.12]",
+        "found": true,
+        "citations": [
+          {
+            "source": "SVAMITVA reform booklet (May 2023).pdf",
+            "page": 12,
+            "quote": "Launch of the Property Card Distribution by Hon’ble Prime Minister As a first milestone of the Scheme, the Hon’ble Prime Minister launched the physical distribution of Property Cards to about 1 lakh Property Owners of 763 villages of six Pilot Phase States (Maharashtra, Karnataka, Haryana, th Uttar Pradesh, Uttarakhand and Madhya Pradesh) on 11 October 2020. Meri Sampatti Mera Haq 12"
+          }
+        ]
+      },
+      "correct": true,
+      "page_in_top5": true,
+      "page_cited": true,
+      "stage_pages": {
+        "vector": [
+          12,
+          4,
+          11,
+          18,
+          10
+        ],
+        "hybrid": [
+          12,
+          4,
+          11,
+          5,
+          18
+        ],
+        "reranked": [
+          12,
+          4,
+          18,
+          20,
+          11
+        ]
+      },
+      "seconds": 2.3619962999946438,
+      "usage": [
+        {
+          "model": "nvidia/nemotron-3.5-embed-1b",
+          "kind": "embedding",
+          "input": 27,
+          "output": null
+        },
+        {
+          "model": "nvidia/nemotron-3.5-rerank-1b",
+          "kind": "reranking",
+          "input": 2975,
+          "output": null
+        },
+        {
+          "model": "gemini-3.5-flash-lite",
+          "kind": "generation",
+          "input": 1508,
+          "output": 26
+        }
+      ],
+      "rerank_score": -3.3182724,
+      "error": null
+    },
+    {
+      "id": "Q10",
+      "question": "Which development plans benefit from high-resolution digital maps?",
+      "type": "text",
+      "expected_answer": "Gram Panchayat Development Plans (GPDP)",
+      "expected_page": 14,
+      "answer": {
+        "answer": "Gram Panchayat Development Plans (GPDP) [p.14]",
+        "found": true,
+        "citations": [
+          {
+            "source": "SVAMITVA reform booklet (May 2023).pdf",
+            "page": 14,
+            "quote": "India and the World. The SVAMITVA Scheme aims to address the root cause for disputes at local level. Sustainable Habitats Creation of High-resolution digital maps for better Gram Panchayat Development Plans (GPDP) leading to improvement across infrastructure like schools, community health centres, rivers, street light, roads etc. through efficient allocation of funds and increased accessibility. Economic Growth The key outcome is to help people monetize their property as a collateral. Furthermore, a boost to India’s economic growth through streamlining of Property tax, in States where it is levied leading to increase in investments and ease of doing business. Meri Sampatti Mera Haq 14"
+          }
+        ]
+      },
+      "correct": true,
+      "page_in_top5": true,
+      "page_cited": true,
+      "stage_pages": {
+        "vector": [
+          14,
+          14,
+          9,
+          20,
+          18
+        ],
+        "hybrid": [
+          14,
+          14,
+          9,
+          20,
+          18
+        ],
+        "reranked": [
+          14,
+          14,
+          9,
+          20,
+          18
+        ]
+      },
+      "seconds": 1.9625874999765074,
+      "usage": [
+        {
+          "model": "nvidia/nemotron-3.5-embed-1b",
+          "kind": "embedding",
+          "input": 12,
+          "output": null
+        },
+        {
+          "model": "nvidia/nemotron-3.5-rerank-1b",
+          "kind": "reranking",
+          "input": 2780,
+          "output": null
+        },
+        {
+          "model": "openai/gpt-oss-20b",
+          "kind": "generation",
+          "input": 1664,
+          "output": 153
+        }
+      ],
+      "rerank_score": -3.5506096,
+      "error": null
+    },
+    {
+      "id": "Q11",
+      "question": "In which month and year was the SVAMITVA expert committee formed?",
+      "type": "text",
+      "expected_answer": "February 2022",
+      "expected_page": 20,
+      "answer": {
+        "answer": "February 2022 [p.20]",
+        "found": true,
+        "citations": [
+          {
+            "source": "SVAMITVA reform booklet (May 2023).pdf",
+            "page": 20,
+            "quote": "Expert Committee Report on SVAMITVA Scheme The Report of Expert Committee on SVAMITVA Scheme was released Shri Sunil Kumar, Secretary, Ministry of Panchayati Raj during the National Conference on SVAMITVA Scheme and Rural Planning held on 3rd November, 2022 at Bhopal, Madhya Pradesh. It provides the guiding principles that States may adopt in order to realize the objectives of the SVAMITVA Scheme holistically. The report is available on svamitva.nic.in The Committee was formed in February 2022 under the Chairmanship of Sh B K Agarwal, Former Secretary to the Government of India and Former Chief Secretary, Government of Himachal Pradesh. It consisted of domain experts from Land Governance, Banking, Survey of India, NIC-GIS, State Revenue and Panchayati Raj Departments, Industry and"
+          }
+        ]
+      },
+      "correct": true,
+      "page_in_top5": true,
+      "page_cited": true,
+      "stage_pages": {
+        "vector": [
+          20,
+          20,
+          4,
+          22,
+          11
+        ],
+        "hybrid": [
+          20,
+          20,
+          4,
+          14,
+          9
+        ],
+        "reranked": [
+          20,
+          20,
+          4,
+          22,
+          14
+        ]
+      },
+      "seconds": 3.2920181000226876,
+      "usage": [
+        {
+          "model": "nvidia/nemotron-3.5-embed-1b",
+          "kind": "embedding",
+          "input": 17,
+          "output": null
+        },
+        {
+          "model": "nvidia/nemotron-3.5-rerank-1b",
+          "kind": "reranking",
+          "input": 2845,
+          "output": null
+        },
+        {
+          "model": "gemini-3.5-flash-lite",
+          "kind": "generation",
+          "input": 1121,
+          "output": 29
+        }
+      ],
+      "rerank_score": -3.304069,
+      "error": null
+    },
+    {
+      "id": "Q12",
+      "question": "What can beneficiaries do in that application?",
+      "type": "text",
+      "expected_answer": "View and download property cards",
+      "expected_page": 10,
+      "answer": {
+        "answer": "view and download the property card [p.10]",
+        "found": true,
+        "citations": [
+          {
+            "source": "SVAMITVA reform booklet (May 2023).pdf",
+            "page": 10,
+            "quote": "SVAMITVA is Leveraging Technology at Scale- Digi-Locker & Dashboard Property cards are now available in DigiLocker app. Beneficiaries can now view and download the property card through the DigiLocker App. Online Monitoring System - A centralized online monitoring and reporting dashboard for real-time progress monitoring of SVAMITVA implementation. SVAMITVA Dashboard Meri Sampatti Mera Haq 10"
+          }
+        ]
+      },
+      "correct": true,
+      "page_in_top5": true,
+      "page_cited": true,
+      "stage_pages": {
+        "vector": [
+          10,
+          14,
+          14,
+          4,
+          12
+        ],
+        "hybrid": [
+          10,
+          12,
+          4,
+          20,
+          18
+        ],
+        "reranked": [
+          10,
+          4,
+          12,
+          20,
+          18
+        ]
+      },
+      "seconds": 3.9230255000002217,
+      "usage": [
+        {
+          "model": "gemini-3.5-flash-lite",
+          "kind": "generation",
+          "input": 86,
+          "output": 18
+        },
+        {
+          "model": "nvidia/nemotron-3.5-embed-1b",
+          "kind": "embedding",
+          "input": 21,
+          "output": null
+        },
+        {
+          "model": "nvidia/nemotron-3.5-rerank-1b",
+          "kind": "reranking",
+          "input": 2897,
+          "output": null
+        },
+        {
+          "model": "gemini-3.5-flash-lite",
+          "kind": "generation",
+          "input": 1513,
+          "output": 29
+        }
+      ],
+      "rerank_score": -3.3573692,
+      "error": null
+    },
+    {
+      "id": "Q13",
+      "question": "Before SVAMITVA, whom did rural property owners depend on for loans?",
+      "type": "table",
+      "expected_answer": "Money lenders",
+      "expected_page": 18,
+      "answer": {
+        "answer": "money lenders with exorbitant interest rates [p.18]",
+        "found": true,
+        "citations": [
+          {
+            "source": "SVAMITVA reform booklet (May 2023).pdf",
+            "page": 18,
+            "quote": "Rura l Land & Property: Before and After\nSVAMITVA\n\n | S. |  |  | Primary |  | Before SVAMITVA | After SVAMITVA |  | \n | No. |  |  | Objective |  |  |  |  | \n1 | 1 |  |  | Banks recognize |  | > Dependence on money lenders with exorbitant interest rates | > Banks amenable to provide loans as per standard practices |  | \n |  |  |  | proof of |  |  |  |  | \n |  |  |  | ownership for |  |  |  |  | \n |  |  |  | rural property |  |  |  |  | \n |  |  |  | owners |  |  |  |  | \n2 |  |  | Aiding survey infrastructure | Aiding survey |  | > Monitoring of works based on laborious ground-work |  | > Panchayats and | \n |  |  |  | infrastructure |  |  |  | Departments can plan | \n |  |  |  |  |  |  |  | their development | \n |  |  |  |  |  |  |  | easily | \n3 |  |  |  | Enabler for |  | > High disputes due to absence of property card with individuals | > Greater social security through title deeds updated using technology | > Greater social | \n |  |  |  | reduction in |  |  |  | security through title | \n |  |  |  | property related |  |  |  | deeds updated using | \n |  |  |  | disputes and |  |  |  | technology | \n |  |  |  | legal cases |  |  |  |  | \n4 |  |  | Enabler as determinant of property tax | Enabler as |  | > Low levels of property tax collection by several states |  | > Streamlined levy of | \n |  |  |  | determinant of |  |  |  | property taxes by | \n |  |  |  | property tax |  |  |  | Panchayats leading to | \n |  |  |  |  |  |  |  | empowerment of the | \n |  |  |  |  |  |  |  | villages | \n\n> Dependence on money\nlenders with exorbitant\ninterest rates\n\n> Banks amenable to\nprovide loans as per\nstandard practices\n\n> Monitoring of works\nbased on laborious\nground-work\n\n> High disputes due to\nabsence of property card\nwith individuals\n\n> Low levels of property\ntax collection by several\nstates"
+          }
+        ]
+      },
+      "correct": true,
+      "page_in_top5": true,
+      "page_cited": true,
+      "stage_pages": {
+        "vector": [
+          18,
+          5,
+          5,
+          4,
+          14
+        ],
+        "hybrid": [
+          18,
+          5,
+          5,
+          4,
+          14
+        ],
+        "reranked": [
+          18,
+          5,
+          5,
+          4,
+          14
+        ]
+      },
+      "seconds": 1.8283672999968985,
+      "usage": [
+        {
+          "model": "nvidia/nemotron-3.5-embed-1b",
+          "kind": "embedding",
+          "input": 18,
+          "output": null
+        },
+        {
+          "model": "nvidia/nemotron-3.5-rerank-1b",
+          "kind": "reranking",
+          "input": 2858,
+          "output": null
+        },
+        {
+          "model": "openai/gpt-oss-20b",
+          "kind": "generation",
+          "input": 1654,
+          "output": 132
+        }
+      ],
+      "rerank_score": -3.362702,
+      "error": null
+    },
+    {
+      "id": "Q14",
+      "question": "After SVAMITVA, which institutions were described as willing to provide loans under standard practices?",
+      "type": "table",
+      "expected_answer": "Banks",
+      "expected_page": 18,
+      "answer": {
+        "answer": "Banks [p.18]",
+        "found": true,
+        "citations": [
+          {
+            "source": "SVAMITVA reform booklet (May 2023).pdf",
+            "page": 18,
+            "quote": "Rura l Land & Property: Before and After\nSVAMITVA\n\n | S. |  |  | Primary |  | Before SVAMITVA | After SVAMITVA |  | \n | No. |  |  | Objective |  |  |  |  | \n1 | 1 |  |  | Banks recognize |  | > Dependence on money lenders with exorbitant interest rates | > Banks amenable to provide loans as per standard practices |  | \n |  |  |  | proof of |  |  |  |  | \n |  |  |  | ownership for |  |  |  |  | \n |  |  |  | rural property |  |  |  |  | \n |  |  |  | owners |  |  |  |  | \n2 |  |  | Aiding survey infrastructure | Aiding survey |  | > Monitoring of works based on laborious ground-work |  | > Panchayats and | \n |  |  |  | infrastructure |  |  |  | Departments can plan | \n |  |  |  |  |  |  |  | their development | \n |  |  |  |  |  |  |  | easily | \n3 |  |  |  | Enabler for |  | > High disputes due to absence of property card with individuals | > Greater social security through title deeds updated using technology | > Greater social | \n |  |  |  | reduction in |  |  |  | security through title | \n |  |  |  | property related |  |  |  | deeds updated using | \n |  |  |  | disputes and |  |  |  | technology | \n |  |  |  | legal cases |  |  |  |  | \n4 |  |  | Enabler as determinant of property tax | Enabler as |  | > Low levels of property tax collection by several states |  | > Streamlined levy of | \n |  |  |  | determinant of |  |  |  | property taxes by | \n |  |  |  | property tax |  |  |  | Panchayats leading to | \n |  |  |  |  |  |  |  | empowerment of the | \n |  |  |  |  |  |  |  | villages | \n\n> Dependence on money\nlenders with exorbitant\ninterest rates\n\n> Banks amenable to\nprovide loans as per\nstandard practices\n\n> Monitoring of works\nbased on laborious\nground-work\n\n> High disputes due to\nabsence of property card\nwith individuals\n\n> Low levels of property\ntax collection by several\nstates"
+          }
+        ]
+      },
+      "correct": true,
+      "page_in_top5": true,
+      "page_cited": true,
+      "stage_pages": {
+        "vector": [
+          18,
+          20,
+          20,
+          11,
+          22
+        ],
+        "hybrid": [
+          18,
+          20,
+          5,
+          4,
+          20
+        ],
+        "reranked": [
+          18,
+          20,
+          4,
+          20,
+          5
+        ]
+      },
+      "seconds": 1.8550113000092097,
+      "usage": [
+        {
+          "model": "nvidia/nemotron-3.5-embed-1b",
+          "kind": "embedding",
+          "input": 21,
+          "output": null
+        },
+        {
+          "model": "nvidia/nemotron-3.5-rerank-1b",
+          "kind": "reranking",
+          "input": 2897,
+          "output": null
+        },
+        {
+          "model": "openai/gpt-oss-20b",
+          "kind": "generation",
+          "input": 1653,
+          "output": 139
+        }
+      ],
+      "rerank_score": -3.459122,
+      "error": null
+    },
+    {
+      "id": "Q15",
+      "question": "Before SVAMITVA, what type of work was used to monitor works under the survey infrastructure objective?",
+      "type": "table",
+      "expected_answer": "Laborious ground-work",
+      "expected_page": 18,
+      "answer": {
+        "answer": "laborious ground-work [p.18]",
+        "found": true,
+        "citations": [
+          {
+            "source": "SVAMITVA reform booklet (May 2023).pdf",
+            "page": 18,
+            "quote": "Rura l Land & Property: Before and After\nSVAMITVA\n\n | S. |  |  | Primary |  | Before SVAMITVA | After SVAMITVA |  | \n | No. |  |  | Objective |  |  |  |  | \n1 | 1 |  |  | Banks recognize |  | > Dependence on money lenders with exorbitant interest rates | > Banks amenable to provide loans as per standard practices |  | \n |  |  |  | proof of |  |  |  |  | \n |  |  |  | ownership for |  |  |  |  | \n |  |  |  | rural property |  |  |  |  | \n |  |  |  | owners |  |  |  |  | \n2 |  |  | Aiding survey infrastructure | Aiding survey |  | > Monitoring of works based on laborious ground-work |  | > Panchayats and | \n |  |  |  | infrastructure |  |  |  | Departments can plan | \n |  |  |  |  |  |  |  | their development | \n |  |  |  |  |  |  |  | easily | \n3 |  |  |  | Enabler for |  | > High disputes due to absence of property card with individuals | > Greater social security through title deeds updated using technology | > Greater social | \n |  |  |  | reduction in |  |  |  | security through title | \n |  |  |  | property related |  |  |  | deeds updated using | \n |  |  |  | disputes and |  |  |  | technology | \n |  |  |  | legal cases |  |  |  |  | \n4 |  |  | Enabler as determinant of property tax | Enabler as |  | > Low levels of property tax collection by several states |  | > Streamlined levy of | \n |  |  |  | determinant of |  |  |  | property taxes by | \n |  |  |  | property tax |  |  |  | Panchayats leading to | \n |  |  |  |  |  |  |  | empowerment of the | \n |  |  |  |  |  |  |  | villages | \n\n> Dependence on money\nlenders with exorbitant\ninterest rates\n\n> Banks amenable to\nprovide loans as per\nstandard practices\n\n> Monitoring of works\nbased on laborious\nground-work\n\n> High disputes due to\nabsence of property card\nwith individuals\n\n> Low levels of property\ntax collection by several\nstates"
+          }
+        ]
+      },
+      "correct": true,
+      "page_in_top5": true,
+      "page_cited": true,
+      "stage_pages": {
+        "vector": [
+          18,
+          9,
+          4,
+          10,
+          11
+        ],
+        "hybrid": [
+          18,
+          9,
+          4,
+          11,
+          14
+        ],
+        "reranked": [
+          18,
+          9,
+          4,
+          14,
+          22
+        ]
+      },
+      "seconds": 1.6702838000055635,
+      "usage": [
+        {
+          "model": "nvidia/nemotron-3.5-embed-1b",
+          "kind": "embedding",
+          "input": 23,
+          "output": null
+        },
+        {
+          "model": "nvidia/nemotron-3.5-rerank-1b",
+          "kind": "reranking",
+          "input": 2923,
+          "output": null
+        },
+        {
+          "model": "openai/gpt-oss-20b",
+          "kind": "generation",
+          "input": 1668,
+          "output": 199
+        }
+      ],
+      "rerank_score": -3.3830922,
+      "error": null
+    },
+    {
+      "id": "Q16",
+      "question": "After SVAMITVA, who can plan their development more easily using survey infrastructure?",
+      "type": "table",
+      "expected_answer": "Panchayats and departments",
+      "expected_page": 18,
+      "answer": {
+        "answer": "Panchayats and Departments [p.18]",
+        "found": true,
+        "citations": [
+          {
+            "source": "SVAMITVA reform booklet (May 2023).pdf",
+            "page": 18,
+            "quote": "Rura l Land & Property: Before and After\nSVAMITVA\n\n | S. |  |  | Primary |  | Before SVAMITVA | After SVAMITVA |  | \n | No. |  |  | Objective |  |  |  |  | \n1 | 1 |  |  | Banks recognize |  | > Dependence on money lenders with exorbitant interest rates | > Banks amenable to provide loans as per standard practices |  | \n |  |  |  | proof of |  |  |  |  | \n |  |  |  | ownership for |  |  |  |  | \n |  |  |  | rural property |  |  |  |  | \n |  |  |  | owners |  |  |  |  | \n2 |  |  | Aiding survey infrastructure | Aiding survey |  | > Monitoring of works based on laborious ground-work |  | > Panchayats and | \n |  |  |  | infrastructure |  |  |  | Departments can plan | \n |  |  |  |  |  |  |  | their development | \n |  |  |  |  |  |  |  | easily | \n3 |  |  |  | Enabler for |  | > High disputes due to absence of property card with individuals | > Greater social security through title deeds updated using technology | > Greater social | \n |  |  |  | reduction in |  |  |  | security through title | \n |  |  |  | property related |  |  |  | deeds updated using | \n |  |  |  | disputes and |  |  |  | technology | \n |  |  |  | legal cases |  |  |  |  | \n4 |  |  | Enabler as determinant of property tax | Enabler as |  | > Low levels of property tax collection by several states |  | > Streamlined levy of | \n |  |  |  | determinant of |  |  |  | property taxes by | \n |  |  |  | property tax |  |  |  | Panchayats leading to | \n |  |  |  |  |  |  |  | empowerment of the | \n |  |  |  |  |  |  |  | villages | \n\n> Dependence on money\nlenders with exorbitant\ninterest rates\n\n> Banks amenable to\nprovide loans as per\nstandard practices\n\n> Monitoring of works\nbased on laborious\nground-work\n\n> High disputes due to\nabsence of property card\nwith individuals\n\n> Low levels of property\ntax collection by several\nstates"
+          }
+        ]
+      },
+      "correct": true,
+      "page_in_top5": true,
+      "page_cited": true,
+      "stage_pages": {
+        "vector": [
+          14,
+          18,
+          9,
+          20,
+          4
+        ],
+        "hybrid": [
+          18,
+          14,
+          9,
+          20,
+          4
+        ],
+        "reranked": [
+          18,
+          9,
+          20,
+          14,
+          4
+        ]
+      },
+      "seconds": 1.6034242000023369,
+      "usage": [
+        {
+          "model": "nvidia/nemotron-3.5-embed-1b",
+          "kind": "embedding",
+          "input": 19,
+          "output": null
+        },
+        {
+          "model": "nvidia/nemotron-3.5-rerank-1b",
+          "kind": "reranking",
+          "input": 2871,
+          "output": null
+        },
+        {
+          "model": "openai/gpt-oss-20b",
+          "kind": "generation",
+          "input": 1683,
+          "output": 134
+        }
+      ],
+      "rerank_score": -3.3826602,
+      "error": null
+    },
+    {
+      "id": "Q17",
+      "question": "What was missing from individuals before SVAMITVA that led to high property disputes?",
+      "type": "table",
+      "expected_answer": "Property cards",
+      "expected_page": 18,
+      "answer": {
+        "answer": "API error: HTTPException",
+        "found": false,
+        "citations": []
+      },
+      "correct": false,
+      "page_in_top5": true,
+      "page_cited": false,
+      "stage_pages": {
+        "vector": [
+          18,
+          14,
+          14,
+          5,
+          5
+        ],
+        "hybrid": [
+          18,
+          14,
+          14,
+          5,
+          4
+        ],
+        "reranked": [
+          18,
+          14,
+          14,
+          5,
+          4
+        ]
+      },
+      "seconds": 11.384027899985085,
+      "usage": [
+        {
+          "model": "nvidia/nemotron-3.5-embed-1b",
+          "kind": "embedding",
+          "input": 19,
+          "output": null
+        },
+        {
+          "model": "nvidia/nemotron-3.5-rerank-1b",
+          "kind": "reranking",
+          "input": 2871,
+          "output": null
+        },
+        {
+          "model": "nvidia/nemotron-3.5-lightning-30b-a3b",
+          "kind": "generation",
+          "input": 1696,
+          "output": 1024
+        }
+      ],
+      "rerank_score": -3.3790247,
+      "error": "HTTPException"
+    },
+    {
+      "id": "Q18",
+      "question": "What tax is expected to be streamlined by Panchayats after SVAMITVA?",
+      "type": "table",
+      "expected_answer": "Property tax",
+      "expected_page": 18,
+      "answer": {
+        "answer": "property taxes [p.18]",
+        "found": true,
+        "citations": [
+          {
+            "source": "SVAMITVA reform booklet (May 2023).pdf",
+            "page": 18,
+            "quote": "Rura l Land & Property: Before and After\nSVAMITVA\n\n | S. |  |  | Primary |  | Before SVAMITVA | After SVAMITVA |  | \n | No. |  |  | Objective |  |  |  |  | \n1 | 1 |  |  | Banks recognize |  | > Dependence on money lenders with exorbitant interest rates | > Banks amenable to provide loans as per standard practices |  | \n |  |  |  | proof of |  |  |  |  | \n |  |  |  | ownership for |  |  |  |  | \n |  |  |  | rural property |  |  |  |  | \n |  |  |  | owners |  |  |  |  | \n2 |  |  | Aiding survey infrastructure | Aiding survey |  | > Monitoring of works based on laborious ground-work |  | > Panchayats and | \n |  |  |  | infrastructure |  |  |  | Departments can plan | \n |  |  |  |  |  |  |  | their development | \n |  |  |  |  |  |  |  | easily | \n3 |  |  |  | Enabler for |  | > High disputes due to absence of property card with individuals | > Greater social security through title deeds updated using technology | > Greater social | \n |  |  |  | reduction in |  |  |  | security through title | \n |  |  |  | property related |  |  |  | deeds updated using | \n |  |  |  | disputes and |  |  |  | technology | \n |  |  |  | legal cases |  |  |  |  | \n4 |  |  | Enabler as determinant of property tax | Enabler as |  | > Low levels of property tax collection by several states |  | > Streamlined levy of | \n |  |  |  | determinant of |  |  |  | property taxes by | \n |  |  |  | property tax |  |  |  | Panchayats leading to | \n |  |  |  |  |  |  |  | empowerment of the | \n |  |  |  |  |  |  |  | villages | \n\n> Dependence on money\nlenders with exorbitant\ninterest rates\n\n> Banks amenable to\nprovide loans as per\nstandard practices\n\n> Monitoring of works\nbased on laborious\nground-work\n\n> High disputes due to\nabsence of property card\nwith individuals\n\n> Low levels of property\ntax collection by several\nstates"
+          }
+        ]
+      },
+      "correct": true,
+      "page_in_top5": true,
+      "page_cited": true,
+      "stage_pages": {
+        "vector": [
+          14,
+          18,
+          20,
+          4,
+          20
+        ],
+        "hybrid": [
+          18,
+          14,
+          20,
+          11,
+          4
+        ],
+        "reranked": [
+          18,
+          14,
+          20,
+          4,
+          20
+        ]
+      },
+      "seconds": 2.462458300011349,
+      "usage": [
+        {
+          "model": "nvidia/nemotron-3.5-embed-1b",
+          "kind": "embedding",
+          "input": 21,
+          "output": null
+        },
+        {
+          "model": "nvidia/nemotron-3.5-rerank-1b",
+          "kind": "reranking",
+          "input": 2897,
+          "output": null
+        },
+        {
+          "model": "gemini-3.5-flash-lite",
+          "kind": "generation",
+          "input": 1636,
+          "output": 25
+        }
+      ],
+      "rerank_score": -3.4202166,
+      "error": null
+    },
+    {
+      "id": "Q19",
+      "question": "How many drone teams does the booklet describe for covering the country?",
+      "type": "scan",
+      "expected_answer": "More than 400",
+      "expected_page": 9,
+      "answer": {
+        "answer": "400+ [p.9]",
+        "found": true,
+        "citations": [
+          {
+            "source": "SVAMITVA reform booklet (May 2023).pdf",
+            "page": 9,
+            "quote": "SVAMITVA is Leveraging Technology at Scale- CORS & Drones Survey grade drones along With Continuous Operating Referencing System (CORS) network to quickly create high-resolution maps. The high-resolution images enable easy recognition of own plots' dimensions. A total of 400+ Drone Teams employing approx. 2000 skilled manpower to cover the entire country. High quality Survey Grade UAVs/Drones enable generation of maps on a scale of 1:500 with an accuracy of +/- 5 cms. Creation of Public Infrastructure of 567 CORS stations, i.e. a geo-positioning infrastructure, which can be used to replace the chain surveys practiced in several States This will also have spill over benefits for all departments in the estimation and checking of public works. Meri Sampatti Mera Haq"
+          }
+        ]
+      },
+      "correct": true,
+      "page_in_top5": true,
+      "page_cited": true,
+      "stage_pages": {
+        "vector": [
+          9,
+          11,
+          4,
+          5,
+          20
+        ],
+        "hybrid": [
+          9,
+          11,
+          5,
+          4,
+          5
+        ],
+        "reranked": [
+          9,
+          11,
+          4,
+          22,
+          5
+        ]
+      },
+      "seconds": 2.7618206000042846,
+      "usage": [
+        {
+          "model": "nvidia/nemotron-3.5-embed-1b",
+          "kind": "embedding",
+          "input": 16,
+          "output": null
+        },
+        {
+          "model": "nvidia/nemotron-3.5-rerank-1b",
+          "kind": "reranking",
+          "input": 2832,
+          "output": null
+        },
+        {
+          "model": "gemini-3.5-flash-lite",
+          "kind": "generation",
+          "input": 1071,
+          "output": 26
+        }
+      ],
+      "rerank_score": -3.4537144,
+      "error": null
+    },
+    {
+      "id": "Q20",
+      "question": "Approximately how many skilled people are employed by the drone teams?",
+      "type": "scan",
+      "expected_answer": "2,000",
+      "expected_page": 9,
+      "answer": {
+        "answer": "approx. 2000 skilled manpower [p.9]",
+        "found": true,
+        "citations": [
+          {
+            "source": "SVAMITVA reform booklet (May 2023).pdf",
+            "page": 9,
+            "quote": "SVAMITVA is Leveraging Technology at Scale- CORS & Drones Survey grade drones along With Continuous Operating Referencing System (CORS) network to quickly create high-resolution maps. The high-resolution images enable easy recognition of own plots' dimensions. A total of 400+ Drone Teams employing approx. 2000 skilled manpower to cover the entire country. High quality Survey Grade UAVs/Drones enable generation of maps on a scale of 1:500 with an accuracy of +/- 5 cms. Creation of Public Infrastructure of 567 CORS stations, i.e. a geo-positioning infrastructure, which can be used to replace the chain surveys practiced in several States This will also have spill over benefits for all departments in the estimation and checking of public works. Meri Sampatti Mera Haq"
+          }
+        ]
+      },
+      "correct": true,
+      "page_in_top5": true,
+      "page_cited": true,
+      "stage_pages": {
+        "vector": [
+          9,
+          11,
+          4,
+          5,
+          18
+        ],
+        "hybrid": [
+          9,
+          11,
+          5,
+          4,
+          18
+        ],
+        "reranked": [
+          9,
+          4,
+          11,
+          12,
+          18
+        ]
+      },
+      "seconds": 1.7455401000042912,
+      "usage": [
+        {
+          "model": "nvidia/nemotron-3.5-embed-1b",
+          "kind": "embedding",
+          "input": 14,
+          "output": null
+        },
+        {
+          "model": "nvidia/nemotron-3.5-rerank-1b",
+          "kind": "reranking",
+          "input": 2806,
+          "output": null
+        },
+        {
+          "model": "gemini-3.5-flash-lite",
+          "kind": "generation",
+          "input": 1549,
+          "output": 32
+        }
+      ],
+      "rerank_score": -3.476851,
+      "error": null
+    },
+    {
+      "id": "Q21",
+      "question": "What map scale can survey-grade UAVs generate?",
+      "type": "scan",
+      "expected_answer": "1:500",
+      "expected_page": 9,
+      "answer": {
+        "answer": "1:500 [p.9]",
+        "found": true,
+        "citations": [
+          {
+            "source": "SVAMITVA reform booklet (May 2023).pdf",
+            "page": 9,
+            "quote": "SVAMITVA is Leveraging Technology at Scale- CORS & Drones Survey grade drones along With Continuous Operating Referencing System (CORS) network to quickly create high-resolution maps. The high-resolution images enable easy recognition of own plots' dimensions. A total of 400+ Drone Teams employing approx. 2000 skilled manpower to cover the entire country. High quality Survey Grade UAVs/Drones enable generation of maps on a scale of 1:500 with an accuracy of +/- 5 cms. Creation of Public Infrastructure of 567 CORS stations, i.e. a geo-positioning infrastructure, which can be used to replace the chain surveys practiced in several States This will also have spill over benefits for all departments in the estimation and checking of public works. Meri Sampatti Mera Haq"
+          }
+        ]
+      },
+      "correct": true,
+      "page_in_top5": true,
+      "page_cited": true,
+      "stage_pages": {
+        "vector": [
+          9,
+          4,
+          11,
+          18,
+          14
+        ],
+        "hybrid": [
+          9,
+          4,
+          18,
+          11,
+          10
+        ],
+        "reranked": [
+          9,
+          4,
+          11,
+          22,
+          14
+        ]
+      },
+      "seconds": 4.885415800003102,
+      "usage": [
+        {
+          "model": "nvidia/nemotron-3.5-embed-1b",
+          "kind": "embedding",
+          "input": 13,
+          "output": null
+        },
+        {
+          "model": "nvidia/nemotron-3.5-rerank-1b",
+          "kind": "reranking",
+          "input": 2793,
+          "output": null
+        },
+        {
+          "model": "gemini-3.5-flash-lite",
+          "kind": "generation",
+          "input": 1055,
+          "output": 28
+        }
+      ],
+      "rerank_score": -3.4175627,
+      "error": null
+    },
+    {
+      "id": "Q22",
+      "question": "What accuracy in centimetres is stated for survey-grade drone maps?",
+      "type": "scan",
+      "expected_answer": "±5 cm",
+      "expected_page": 9,
+      "answer": {
+        "answer": "+/- 5 cms [p.9]",
+        "found": true,
+        "citations": [
+          {
+            "source": "SVAMITVA reform booklet (May 2023).pdf",
+            "page": 9,
+            "quote": "SVAMITVA is Leveraging Technology at Scale- CORS & Drones Survey grade drones along With Continuous Operating Referencing System (CORS) network to quickly create high-resolution maps. The high-resolution images enable easy recognition of own plots' dimensions. A total of 400+ Drone Teams employing approx. 2000 skilled manpower to cover the entire country. High quality Survey Grade UAVs/Drones enable generation of maps on a scale of 1:500 with an accuracy of +/- 5 cms. Creation of Public Infrastructure of 567 CORS stations, i.e. a geo-positioning infrastructure, which can be used to replace the chain surveys practiced in several States This will also have spill over benefits for all departments in the estimation and checking of public works. Meri Sampatti Mera Haq"
+          }
+        ]
+      },
+      "correct": true,
+      "page_in_top5": true,
+      "page_cited": true,
+      "stage_pages": {
+        "vector": [
+          9,
+          4,
+          11,
+          18,
+          20
+        ],
+        "hybrid": [
+          9,
+          4,
+          11,
+          14,
+          14
+        ],
+        "reranked": [
+          9,
+          4,
+          11,
+          22,
+          14
+        ]
+      },
+      "seconds": 4.423729199988884,
+      "usage": [
+        {
+          "model": "nvidia/nemotron-3.5-embed-1b",
+          "kind": "embedding",
+          "input": 15,
+          "output": null
+        },
+        {
+          "model": "nvidia/nemotron-3.5-rerank-1b",
+          "kind": "reranking",
+          "input": 2819,
+          "output": null
+        },
+        {
+          "model": "gemini-3.5-flash-lite",
+          "kind": "generation",
+          "input": 1057,
+          "output": 27
+        }
+      ],
+      "rerank_score": -3.4506223,
+      "error": null
+    },
+    {
+      "id": "Q23",
+      "question": "How many CORS stations are described as public infrastructure in the booklet?",
+      "type": "scan",
+      "expected_answer": "567",
+      "expected_page": 9,
+      "answer": {
+        "answer": "567 [p.9]",
+        "found": true,
+        "citations": [
+          {
+            "source": "SVAMITVA reform booklet (May 2023).pdf",
+            "page": 9,
+            "quote": "SVAMITVA is Leveraging Technology at Scale- CORS & Drones Survey grade drones along With Continuous Operating Referencing System (CORS) network to quickly create high-resolution maps. The high-resolution images enable easy recognition of own plots' dimensions. A total of 400+ Drone Teams employing approx. 2000 skilled manpower to cover the entire country. High quality Survey Grade UAVs/Drones enable generation of maps on a scale of 1:500 with an accuracy of +/- 5 cms. Creation of Public Infrastructure of 567 CORS stations, i.e. a geo-positioning infrastructure, which can be used to replace the chain surveys practiced in several States This will also have spill over benefits for all departments in the estimation and checking of public works. Meri Sampatti Mera Haq"
+          }
+        ]
+      },
+      "correct": true,
+      "page_in_top5": true,
+      "page_cited": true,
+      "stage_pages": {
+        "vector": [
+          9,
+          11,
+          12,
+          4,
+          14
+        ],
+        "hybrid": [
+          9,
+          5,
+          14,
+          12,
+          4
+        ],
+        "reranked": [
+          9,
+          18,
+          14,
+          4,
+          22
+        ]
+      },
+      "seconds": 2.09302139999636,
+      "usage": [
+        {
+          "model": "nvidia/nemotron-3.5-embed-1b",
+          "kind": "embedding",
+          "input": 17,
+          "output": null
+        },
+        {
+          "model": "nvidia/nemotron-3.5-rerank-1b",
+          "kind": "reranking",
+          "input": 2845,
+          "output": null
+        },
+        {
+          "model": "gemini-3.5-flash-lite",
+          "kind": "generation",
+          "input": 1620,
+          "output": 26
+        }
+      ],
+      "rerank_score": -3.420298,
+      "error": null
+    },
+    {
+      "id": "Q24",
+      "question": "What traditional surveying method can the CORS infrastructure replace?",
+      "type": "scan",
+      "expected_answer": "Chain surveys",
+      "expected_page": 9,
+      "answer": {
+        "answer": "chain surveys [p.9]",
+        "found": true,
+        "citations": [
+          {
+            "source": "SVAMITVA reform booklet (May 2023).pdf",
+            "page": 9,
+            "quote": "SVAMITVA is Leveraging Technology at Scale- CORS & Drones Survey grade drones along With Continuous Operating Referencing System (CORS) network to quickly create high-resolution maps. The high-resolution images enable easy recognition of own plots' dimensions. A total of 400+ Drone Teams employing approx. 2000 skilled manpower to cover the entire country. High quality Survey Grade UAVs/Drones enable generation of maps on a scale of 1:500 with an accuracy of +/- 5 cms. Creation of Public Infrastructure of 567 CORS stations, i.e. a geo-positioning infrastructure, which can be used to replace the chain surveys practiced in several States This will also have spill over benefits for all departments in the estimation and checking of public works. Meri Sampatti Mera Haq"
+          }
+        ]
+      },
+      "correct": true,
+      "page_in_top5": true,
+      "page_cited": true,
+      "stage_pages": {
+        "vector": [
+          9,
+          4,
+          18,
+          5,
+          14
+        ],
+        "hybrid": [
+          9,
+          4,
+          18,
+          14,
+          5
+        ],
+        "reranked": [
+          9,
+          18,
+          4,
+          5,
+          11
+        ]
+      },
+      "seconds": 1.9545763000060106,
+      "usage": [
+        {
+          "model": "nvidia/nemotron-3.5-embed-1b",
+          "kind": "embedding",
+          "input": 14,
+          "output": null
+        },
+        {
+          "model": "nvidia/nemotron-3.5-rerank-1b",
+          "kind": "reranking",
+          "input": 2806,
+          "output": null
+        },
+        {
+          "model": "gemini-3.5-flash-lite",
+          "kind": "generation",
+          "input": 1602,
+          "output": 25
+        }
+      ],
+      "rerank_score": -3.461985,
+      "error": null
+    },
+    {
+      "id": "Q25",
+      "question": "What exact battery capacity in milliamp-hours is specified for the survey drones?",
+      "type": "unanswerable",
+      "expected_answer": "I don't know",
+      "expected_page": null,
+      "answer": {
+        "answer": "I don't know. I could not find this in the document.",
+        "found": false,
+        "citations": []
+      },
+      "correct": true,
+      "page_in_top5": false,
+      "page_cited": false,
+      "stage_pages": {
+        "vector": [
+          9,
+          4,
+          11,
+          18,
+          5
+        ],
+        "hybrid": [
+          9,
+          4,
+          5,
+          14,
+          11
+        ],
+        "reranked": [
+          9,
+          4,
+          11,
+          22,
+          5
+        ]
+      },
+      "seconds": 0.8155063000012888,
+      "usage": [
+        {
+          "model": "nvidia/nemotron-3.5-embed-1b",
+          "kind": "embedding",
+          "input": 18,
+          "output": null
+        },
+        {
+          "model": "nvidia/nemotron-3.5-rerank-1b",
+          "kind": "reranking",
+          "input": 2858,
+          "output": null
+        }
+      ],
+      "rerank_score": -3.700248,
+      "error": null
+    },
+    {
+      "id": "Q26",
+      "question": "What is the exact registration fee for a property card in Tamil Nadu in rupees?",
+      "type": "unanswerable",
+      "expected_answer": "I don't know",
+      "expected_page": null,
+      "answer": {
+        "answer": "I don't know. I could not find this in the document.",
+        "found": false,
+        "citations": []
+      },
+      "correct": true,
+      "page_in_top5": false,
+      "page_cited": false,
+      "stage_pages": {
+        "vector": [
+          12,
+          18,
+          4,
+          14,
+          20
+        ],
+        "hybrid": [
+          12,
+          10,
+          18,
+          14,
+          4
+        ],
+        "reranked": [
+          12,
+          10,
+          4,
+          18,
+          5
+        ]
+      },
+      "seconds": 0.8196215999923879,
+      "usage": [
+        {
+          "model": "nvidia/nemotron-3.5-embed-1b",
+          "kind": "embedding",
+          "input": 20,
+          "output": null
+        },
+        {
+          "model": "nvidia/nemotron-3.5-rerank-1b",
+          "kind": "reranking",
+          "input": 2884,
+          "output": null
+        }
+      ],
+      "rerank_score": -3.6926343,
+      "error": null
+    },
+    {
+      "id": "Q27",
+      "question": "Which Python version was used to build the SVAMITVA monitoring dashboard?",
+      "type": "unanswerable",
+      "expected_answer": "I don't know",
+      "expected_page": null,
+      "answer": {
+        "answer": "I don't know. I could not find this in the document.",
+        "found": false,
+        "citations": []
+      },
+      "correct": true,
+      "page_in_top5": false,
+      "page_cited": false,
+      "stage_pages": {
+        "vector": [
+          10,
+          4,
+          20,
+          14,
+          20
+        ],
+        "hybrid": [
+          10,
+          4,
+          20,
+          9,
+          14
+        ],
+        "reranked": [
+          10,
+          4,
+          18,
+          20,
+          14
+        ]
+      },
+      "seconds": 0.810492599994177,
+      "usage": [
+        {
+          "model": "nvidia/nemotron-3.5-embed-1b",
+          "kind": "embedding",
+          "input": 17,
+          "output": null
+        },
+        {
+          "model": "nvidia/nemotron-3.5-rerank-1b",
+          "kind": "reranking",
+          "input": 2845,
+          "output": null
+        }
+      ],
+      "rerank_score": -3.5980651,
+      "error": null
+    },
+    {
+      "id": "Q28",
+      "question": "What is the serial number of the first CORS receiver installed under SVAMITVA?",
+      "type": "unanswerable",
+      "expected_answer": "I don't know",
+      "expected_page": null,
+      "answer": {
+        "answer": "I don't know. I could not find this in the document.",
+        "found": false,
+        "citations": []
+      },
+      "correct": true,
+      "page_in_top5": false,
+      "page_cited": false,
+      "stage_pages": {
+        "vector": [
+          9,
+          4,
+          10,
+          11,
+          14
+        ],
+        "hybrid": [
+          9,
+          14,
+          10,
+          4,
+          14
+        ],
+        "reranked": [
+          9,
+          4,
+          11,
+          18,
+          14
+        ]
+      },
+      "seconds": 0.8281861999857938,
+      "usage": [
+        {
+          "model": "nvidia/nemotron-3.5-embed-1b",
+          "kind": "embedding",
+          "input": 20,
+          "output": null
+        },
+        {
+          "model": "nvidia/nemotron-3.5-rerank-1b",
+          "kind": "reranking",
+          "input": 2884,
+          "output": null
+        }
+      ],
+      "rerank_score": -3.6515684,
+      "error": null
+    },
+    {
+      "id": "Q29",
+      "question": "What is the official password of the SVAMITVA dashboard?",
+      "type": "unanswerable",
+      "expected_answer": "I don't know",
+      "expected_page": null,
+      "answer": {
+        "answer": "I don't know. I could not find this in the document.",
+        "found": false,
+        "citations": []
+      },
+      "correct": true,
+      "page_in_top5": false,
+      "page_cited": false,
+      "stage_pages": {
+        "vector": [
+          10,
+          22,
+          4,
+          20,
+          20
+        ],
+        "hybrid": [
+          10,
+          14,
+          4,
+          20,
+          22
+        ],
+        "reranked": [
+          10,
+          4,
+          20,
+          14,
+          20
+        ]
+      },
+      "seconds": 0.8175097999919672,
+      "usage": [
+        {
+          "model": "nvidia/nemotron-3.5-embed-1b",
+          "kind": "embedding",
+          "input": 15,
+          "output": null
+        },
+        {
+          "model": "nvidia/nemotron-3.5-rerank-1b",
+          "kind": "reranking",
+          "input": 2819,
+          "output": null
+        }
+      ],
+      "rerank_score": -3.5754917,
+      "error": null
+    },
+    {
+      "id": "Q30",
+      "question": "What exact brand and model of laptop is issued to each drone operator?",
+      "type": "unanswerable",
+      "expected_answer": "I don't know",
+      "expected_page": null,
+      "answer": {
+        "answer": "I don't know. I could not find this in the document.",
+        "found": false,
+        "citations": []
+      },
+      "correct": true,
+      "page_in_top5": false,
+      "page_cited": false,
+      "stage_pages": {
+        "vector": [
+          9,
+          4,
+          12,
+          11,
+          10
+        ],
+        "hybrid": [
+          9,
+          4,
+          11,
+          14,
+          5
+        ],
+        "reranked": [
+          9,
+          4,
+          11,
+          10,
+          22
+        ]
+      },
+      "seconds": 0.8380062000069302,
+      "usage": [
+        {
+          "model": "nvidia/nemotron-3.5-embed-1b",
+          "kind": "embedding",
+          "input": 16,
+          "output": null
+        },
+        {
+          "model": "nvidia/nemotron-3.5-rerank-1b",
+          "kind": "reranking",
+          "input": 2832,
+          "output": null
+        }
+      ],
+      "rerank_score": -3.7568474,
+      "error": null
+    }
+  ]
+}

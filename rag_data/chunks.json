@@ -1,0 +1,136 @@
+{
+  "embedding_model": "nvidia/nemotron-3.5-embed-1b",
+  "source_url": "https://static.pib.gov.in/WriteReadData/specificdocs/documents/2023/may/doc202351190201.pdf",
+  "chunks": [
+    {
+      "id": 1,
+      "source": "SVAMITVA reform booklet (May 2023).pdf",
+      "section": "Introduction",
+      "detected_title": "Introduction",
+      "page": 4,
+      "type": "text",
+      "text": "Introduction SVAMITVA (Survey of Villages and Mapping with Improvised Technology in Village Areas) has been envisioned as a Central Sector Scheme to provide an integrated inhabited(abadi) property ownership solution for rural India. The Pilot Phase of the Scheme was launched by the Hon'ble Prime Minister on 24th April 2020 on the occasion of the National Panchayati Raj Day. The demarcation of rural inhabited land is done using Drone Surveying technology with the collaborative efforts of the Ministry of Panchayati Raj, Survey of India, National Informatics Centre (NIC), State Revenue Departments and State Panchayati Raj Departments. This will provide the ‘record of rights’ to village household owners in the form of Property Cards/Title Deeds. Meri Sampatti Mera Haq 4",
+      "needs_review": false
+    },
+    {
+      "id": 2,
+      "source": "SVAMITVA reform booklet (May 2023).pdf",
+      "section": "Need for Reform",
+      "detected_title": "Need for Reform",
+      "page": 5,
+      "type": "text",
+      "text": "Need for Reform Since independence, government surveys of rural land have been restricted to agricultural land. In several states the inhabited areas of villages – known as “abadi” land in Uttar Pradesh and Madhya Pradesh, ”lal dora” land in Punjab and Haryana, “gaothan” land in Maharashtra and Gujarat, among others – have largely remained out of the purview of such surveys. As a result, many village communities across India do not possess record of rights, and their claim of ownership over land in “abadi” area depends largely on their actual possession of the property. In the absence of a legal document, the owners of the properties in the rural areas are not able to utilize their own property as a",
+      "needs_review": false
+    },
+    {
+      "id": 3,
+      "source": "SVAMITVA reform booklet (May 2023).pdf",
+      "section": "Need for Reform",
+      "detected_title": "Need for Reform",
+      "page": 5,
+      "type": "text",
+      "text": "possession of the property. In the absence of a legal document, the owners of the properties in the rural areas are not able to utilize their own property as a financial asset for availing loans from banks. Therefore, to provide the right of the property to the household owner backed by the amendments in State Land Revenue Code/Acts, there is a need to use technology to provide benefits to the rural households. Meri Sampatti Mera Haq 5",
+      "needs_review": false
+    },
+    {
+      "id": 4,
+      "source": "SVAMITVA reform booklet (May 2023).pdf",
+      "section": "CORS and Drones",
+      "detected_title": "SVAMITVA is Leveraging Technology at",
+      "page": 9,
+      "type": "scan",
+      "text": "SVAMITVA is Leveraging Technology at Scale- CORS & Drones Survey grade drones along With Continuous Operating Referencing System (CORS) network to quickly create high-resolution maps. The high-resolution images enable easy recognition of own plots' dimensions. A total of 400+ Drone Teams employing approx. 2000 skilled manpower to cover the entire country. High quality Survey Grade UAVs/Drones enable generation of maps on a scale of 1:500 with an accuracy of +/- 5 cms. Creation of Public Infrastructure of 567 CORS stations, i.e. a geo-positioning infrastructure, which can be used to replace the chain surveys practiced in several States This will also have spill over benefits for all departments in the estimation and checking of public works. Meri Sampatti Mera Haq",
+      "needs_review": true
+    },
+    {
+      "id": 5,
+      "source": "SVAMITVA reform booklet (May 2023).pdf",
+      "section": "DigiLocker and Dashboard",
+      "detected_title": "SVAMITVA is Leveraging Technology at",
+      "page": 10,
+      "type": "text",
+      "text": "SVAMITVA is Leveraging Technology at Scale- Digi-Locker & Dashboard Property cards are now available in DigiLocker app. Beneficiaries can now view and download the property card through the DigiLocker App. Online Monitoring System - A centralized online monitoring and reporting dashboard for real-time progress monitoring of SVAMITVA implementation. SVAMITVA Dashboard Meri Sampatti Mera Haq 10",
+      "needs_review": false
+    },
+    {
+      "id": 6,
+      "source": "SVAMITVA reform booklet (May 2023).pdf",
+      "section": "Coverage",
+      "detected_title": "Coverage",
+      "page": 11,
+      "type": "text",
+      "text": "Coverage MoU signed with 31 States and UTs for implementation of SVAMITVA Scheme. Nearl y 2.38 lakh villages covered till 31st March 2023 and remaining villages planned to be covered with drone survey by March 2024. Broad Activities of the Scheme Include Meri Sampatti Mera Haq 11",
+      "needs_review": false
+    },
+    {
+      "id": 7,
+      "source": "SVAMITVA reform booklet (May 2023).pdf",
+      "section": "Property Card Distribution",
+      "detected_title": "Launch of the Property Card Distribution",
+      "page": 12,
+      "type": "text",
+      "text": "Launch of the Property Card Distribution by Hon’ble Prime Minister As a first milestone of the Scheme, the Hon’ble Prime Minister launched the physical distribution of Property Cards to about 1 lakh Property Owners of 763 villages of six Pilot Phase States (Maharashtra, Karnataka, Haryana, th Uttar Pradesh, Uttarakhand and Madhya Pradesh) on 11 October 2020. Meri Sampatti Mera Haq 12",
+      "needs_review": false
+    },
+    {
+      "id": 8,
+      "source": "SVAMITVA reform booklet (May 2023).pdf",
+      "section": "Benefits",
+      "detected_title": "SVAMITVA Led Benefits for the Property",
+      "page": 14,
+      "type": "text",
+      "text": "SVAMITVA Led Benefits for the Property Owners & Rural Landscape Inclusive Society Throughout the history, scholars and development specialists have linked ‘Access to Property Rights’ with ‘Improvement in socio-economic standards of vulnerable population in villages’. The SVAMITVA Scheme aims to enable the same. Land Governance Land is an essential resource for any economic activity aimed at creation of material wealth in the world. Lack of clearly demarcated Abadi area has led to high number of land-conflict cases. As per reports, millions of people suffer the impact of land conflicts across India and the World. The SVAMITVA Scheme aims to address the root cause for disputes at local level. Sustainable Habitats Creation of High-resolution digital maps for better Gram Panchayat Development",
+      "needs_review": false
+    },
+    {
+      "id": 9,
+      "source": "SVAMITVA reform booklet (May 2023).pdf",
+      "section": "Benefits",
+      "detected_title": "SVAMITVA Led Benefits for the Property",
+      "page": 14,
+      "type": "text",
+      "text": "India and the World. The SVAMITVA Scheme aims to address the root cause for disputes at local level. Sustainable Habitats Creation of High-resolution digital maps for better Gram Panchayat Development Plans (GPDP) leading to improvement across infrastructure like schools, community health centres, rivers, street light, roads etc. through efficient allocation of funds and increased accessibility. Economic Growth The key outcome is to help people monetize their property as a collateral. Furthermore, a boost to India’s economic growth through streamlining of Property tax, in States where it is levied leading to increase in investments and ease of doing business. Meri Sampatti Mera Haq 14",
+      "needs_review": false
+    },
+    {
+      "id": 10,
+      "source": "SVAMITVA reform booklet (May 2023).pdf",
+      "section": "Rural Land and Property: Before and After SVAMITVA",
+      "detected_title": "Rura l Land & Property: Before and After",
+      "page": 18,
+      "type": "table",
+      "text": "Rura l Land & Property: Before and After\nSVAMITVA\n\n | S. |  |  | Primary |  | Before SVAMITVA | After SVAMITVA |  | \n | No. |  |  | Objective |  |  |  |  | \n1 | 1 |  |  | Banks recognize |  | > Dependence on money lenders with exorbitant interest rates | > Banks amenable to provide loans as per standard practices |  | \n |  |  |  | proof of |  |  |  |  | \n |  |  |  | ownership for |  |  |  |  | \n |  |  |  | rural property |  |  |  |  | \n |  |  |  | owners |  |  |  |  | \n2 |  |  | Aiding survey infrastructure | Aiding survey |  | > Monitoring of works based on laborious ground-work |  | > Panchayats and | \n |  |  |  | infrastructure |  |  |  | Departments can plan | \n |  |  |  |  |  |  |  | their development | \n |  |  |  |  |  |  |  | easily | \n3 |  |  |  | Enabler for |  | > High disputes due to absence of property card with individuals | > Greater social security through title deeds updated using technology | > Greater social | \n |  |  |  | reduction in |  |  |  | security through title | \n |  |  |  | property related |  |  |  | deeds updated using | \n |  |  |  | disputes and |  |  |  | technology | \n |  |  |  | legal cases |  |  |  |  | \n4 |  |  | Enabler as determinant of property tax | Enabler as |  | > Low levels of property tax collection by several states |  | > Streamlined levy of | \n |  |  |  | determinant of |  |  |  | property taxes by | \n |  |  |  | property tax |  |  |  | Panchayats leading to | \n |  |  |  |  |  |  |  | empowerment of the | \n |  |  |  |  |  |  |  | villages | \n\n> Dependence on money\nlenders with exorbitant\ninterest rates\n\n> Banks amenable to\nprovide loans as per\nstandard practices\n\n> Monitoring of works\nbased on laborious\nground-work\n\n> High disputes due to\nabsence of property card\nwith individuals\n\n> Low levels of property\ntax collection by several\nstates",
+      "needs_review": false
+    },
+    {
+      "id": 11,
+      "source": "SVAMITVA reform booklet (May 2023).pdf",
+      "section": "Expert Committee Report",
+      "detected_title": "Expert Committee Report on SVAMITVA",
+      "page": 20,
+      "type": "text",
+      "text": "Expert Committee Report on SVAMITVA Scheme The Report of Expert Committee on SVAMITVA Scheme was released Shri Sunil Kumar, Secretary, Ministry of Panchayati Raj during the National Conference on SVAMITVA Scheme and Rural Planning held on 3rd November, 2022 at Bhopal, Madhya Pradesh. It provides the guiding principles that States may adopt in order to realize the objectives of the SVAMITVA Scheme holistically. The report is available on svamitva.nic.in The Committee was formed in February 2022 under the Chairmanship of Sh B K Agarwal, Former Secretary to the Government of India and Former Chief Secretary, Government of Himachal Pradesh. It consisted of domain experts from Land Governance, Banking, Survey of India, NIC-GIS, State Revenue and Panchayati Raj Departments, Industry and",
+      "needs_review": false
+    },
+    {
+      "id": 12,
+      "source": "SVAMITVA reform booklet (May 2023).pdf",
+      "section": "Expert Committee Report",
+      "detected_title": "Expert Committee Report on SVAMITVA",
+      "page": 20,
+      "type": "text",
+      "text": "India and Former Chief Secretary, Government of Himachal Pradesh. It consisted of domain experts from Land Governance, Banking, Survey of India, NIC-GIS, State Revenue and Panchayati Raj Departments, Industry and premier Planning and Architecture Institutes. Recommendations have been curated to promote transparency in the implementation of SVAMITVA Scheme, increase bankability of property cards, promote accurate assessment and collection of property tax, wider adoption of SVAMITVA data by different agencies, and develop accurate village plans for development using spatial data of SVAMITVA Scheme Meri Sampatti Mera Haq 20",
+      "needs_review": false
+    },
+    {
+      "id": 13,
+      "source": "SVAMITVA reform booklet (May 2023).pdf",
+      "section": "National Meet",
+      "detected_title": "Endorsements: Government",
+      "page": 22,
+      "type": "text",
+      "text": "Endorsements: Government Hon’ble Minister, Panchayati Raj, Sh Giriaj Singh inaugurates National Meet on SVAMITVA Scheme on 14th September 2021 The conference saw the participation of more than 60 officials from 26 States and UTs, Survey of India and Central Ministries. Senior officers from the Department of Land Resources, Ministry of Civil Aviation, NITI Aayog, Ministry of Rural Development attended the program. Meri Sampatti Mera Haq 22",
+      "needs_review": false
+    }
+  ]
+}

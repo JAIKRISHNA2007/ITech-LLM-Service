@@ -141,3 +141,78 @@ For example, a long document can be split into overlapping passages. Each passag
 - Gemini: https://ai.google.dev/gemini-api/docs/openai
 - Groq: https://console.groq.com/docs/overview
 - NVIDIA: https://docs.api.nvidia.com/nim/reference/llm-apis
+
+<!-- M2 START -->
+# Lab 2 — M2 Chat with Your Document
+
+Project domain: rural land monitoring; selected pages of the official [SVAMITVA reform booklet (May 2023)](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2023/may/doc202351190201.pdf). Page 9 is an image-only rasterized test sample, not a historical physical scan. Original page numbering is retained. No private documents are uploaded.
+
+```mermaid
+flowchart TD
+ A[Public PDF: laptop] --> B[Text, table, OCR parsing]
+ B --> C[120-word chunks with 30-word overlap; whole tables]
+ C --> D[Document embeddings and small repository store]
+ D --> E[Render: hybrid BM25 and vector search]
+ Q[Question and history] --> R[Standalone question rewrite]
+ R --> E
+ E --> F[RRF top 20 and cross-encoder rerank]
+ F --> G[Top 5 and score gate]
+ G -->|Low score| H[I don't know]
+ G -->|Sufficient score| I[M1 provider router]
+ I --> J[Answer with validated page citations]
+ J --> K[M1 cache]
+```
+
+`POST /answer` accepts `{"question":"What application allows beneficiaries to access property cards?","history":[]}` and returns `answer`, `found`, and `citations` (`source`, `page`, `quote`). The store is indexed locally using `python ingest.py`; only lightweight search and remote model calls run on Render. Re-index when changing the embedding model. The original `/chat` and `/extract` endpoints remain intact.
+
+## Parser comparison
+
+
+Source: https://static.pib.gov.in/WriteReadData/specificdocs/documents/2023/may/doc202351190201.pdf
+
+Page 9 is a deliberately rasterized scan simulation; OCR/vision outputs are available for manual review.
+
+| Page | Type | Tool | Output | Notes |
+|---:|---|---|---|---|
+| 4 | text | PyMuPDF | 118 words; overlap 1.00 | selected |
+| 4 | text | pdfplumber | 118 words; overlap 1.00 | not selected |
+| 5 | text | PyMuPDF | 167 words; overlap 1.00 | selected |
+| 5 | text | pdfplumber | 167 words; overlap 1.00 | not selected |
+| 9 | scan (rasterized) | RapidOCR | 119 words; reference overlap 1.00 | selected; manual review required |
+| 9 | scan (rasterized) | Gemini vision | 0 words; reference overlap 0.00 | Vision unavailable: HTTPStatusError |
+| 10 | text | PyMuPDF | 55 words; overlap 1.00 | selected |
+| 10 | text | pdfplumber | 55 words; overlap 1.00 | not selected |
+| 11 | text | PyMuPDF | 46 words; overlap 0.97 | not selected |
+| 11 | text | pdfplumber | 47 words; overlap 0.97 | selected |
+| 12 | text | PyMuPDF | 61 words; overlap 1.00 | selected |
+| 12 | text | pdfplumber | 61 words; overlap 1.00 | not selected |
+| 14 | text | PyMuPDF | 193 words; overlap 1.00 | selected |
+| 14 | text | pdfplumber | 193 words; overlap 1.00 | not selected |
+| 18 | table | PyMuPDF find_tables | 351 words; 11/11 row/header markers | not selected |
+| 18 | table | pdfplumber | 387 words; 11/11 row/header markers | selected |
+| 20 | text | PyMuPDF | 177 words; overlap 1.00 | selected |
+| 20 | text | pdfplumber | 177 words; overlap 1.00 | not selected |
+| 22 | text | PyMuPDF | 66 words; overlap 1.00 | selected |
+| 22 | text | pdfplumber | 66 words; overlap 1.00 | not selected |
+
+## Evaluation: baseline vs improved
+
+| Metric | Baseline | Improved |
+|---|---:|---:|
+| Right page in top 5 | 24/24 | 24/24 |
+| Right page cited | 24/24 | 23/24 |
+| Answer correct (phrase match / refusal) | 30/30 | 29/30 |
+| Correct I don’t know | 6/6 | 6/6 |
+| Wrong I don’t know | 0/24 | 0/24 |
+| Median seconds / p95 seconds | 2.00 / 5.54 | 2.03 / 5.62 |
+| Mean generation tokens / question | 1408.2 (30/30 known) | 1150.4 (29/30 known) |
+| Mean all reported tokens / question | 1425.1 (30/30 known) | 4015.8 (29/30 known) |
+| Equivalent paid generation USD / question | $0.000495 | $0.000441 |
+| API errors | 0 | 1 |
+
+Full measurements and failure analysis: [report.md](report.md); [golden.json](golden.json); [eval_details.json](eval_details.json). Review all failures and OCR/table outputs manually before submission.
+
+## CI gate
+
+GitHub Actions runs unit tests and a stratified 10-question evaluation with a 70% minimum score. Store provider keys as GitHub Actions secrets, never in the repository. Add actual green and red run screenshots here after verifying both runs.
+

@@ -1,0 +1,420 @@
+[
+  {
+    "id": "Q01",
+    "type": "text",
+    "question": "When was the pilot phase of the SVAMITVA scheme launched?",
+    "expected_answer": "24 April 2020",
+    "source": "SVAMITVA reform booklet (May 2023).pdf",
+    "page": 4,
+    "match": [
+      [
+        "24 april 2020",
+        "24th april 2020",
+        "april 24 2020",
+        "april 24th 2020"
+      ]
+    ]
+  },
+  {
+    "id": "Q02",
+    "type": "text",
+    "question": "What type of government scheme is SVAMITVA?",
+    "expected_answer": "Central Sector Scheme",
+    "source": "SVAMITVA reform booklet (May 2023).pdf",
+    "page": 4,
+    "match": [
+      [
+        "central sector"
+      ]
+    ]
+  },
+  {
+    "id": "Q03",
+    "type": "text",
+    "question": "What technology is used to demarcate rural inhabited land?",
+    "expected_answer": "Drone surveying",
+    "source": "SVAMITVA reform booklet (May 2023).pdf",
+    "page": 4,
+    "match": [
+      [
+        "drone",
+        "drones"
+      ]
+    ]
+  },
+  {
+    "id": "Q04",
+    "type": "text",
+    "question": "What form of ownership document is provided to village household owners?",
+    "expected_answer": "Property cards or title deeds",
+    "source": "SVAMITVA reform booklet (May 2023).pdf",
+    "page": 4,
+    "match": [
+      [
+        "property cards",
+        "property card",
+        "title deeds",
+        "title deed"
+      ]
+    ]
+  },
+  {
+    "id": "Q05",
+    "type": "text",
+    "question": "Before SVAMITVA, government surveys of rural land were mainly restricted to what kind of land?",
+    "expected_answer": "Agricultural land",
+    "source": "SVAMITVA reform booklet (May 2023).pdf",
+    "page": 5,
+    "match": [
+      [
+        "agricultural land",
+        "agriculture"
+      ]
+    ]
+  },
+  {
+    "id": "Q06",
+    "type": "text",
+    "question": "What are rural inhabited areas called in Punjab and Haryana?",
+    "expected_answer": "Lal dora",
+    "source": "SVAMITVA reform booklet (May 2023).pdf",
+    "page": 5,
+    "match": [
+      [
+        "lal dora"
+      ]
+    ]
+  },
+  {
+    "id": "Q07",
+    "type": "text",
+    "question": "What application allows beneficiaries to access property cards?",
+    "expected_answer": "DigiLocker",
+    "source": "SVAMITVA reform booklet (May 2023).pdf",
+    "page": 10,
+    "match": [
+      [
+        "digilocker",
+        "digi locker"
+      ]
+    ]
+  },
+  {
+    "id": "Q08",
+    "type": "text",
+    "question": "How many states and union territories had signed an MoU, according to the booklet coverage section?",
+    "expected_answer": "31",
+    "source": "SVAMITVA reform booklet (May 2023).pdf",
+    "page": 11,
+    "match": [
+      [
+        "31",
+        "thirty one"
+      ]
+    ]
+  },
+  {
+    "id": "Q09",
+    "type": "text",
+    "question": "How many villages were included in the first milestone of physical property-card distribution on 11 October 2020?",
+    "expected_answer": "763",
+    "source": "SVAMITVA reform booklet (May 2023).pdf",
+    "page": 12,
+    "match": [
+      [
+        "763"
+      ]
+    ]
+  },
+  {
+    "id": "Q10",
+    "type": "text",
+    "question": "Which development plans benefit from high-resolution digital maps?",
+    "expected_answer": "Gram Panchayat Development Plans (GPDP)",
+    "source": "SVAMITVA reform booklet (May 2023).pdf",
+    "page": 14,
+    "match": [
+      [
+        "gram panchayat development plans",
+        "gram panchayat development plan",
+        "gpdp"
+      ]
+    ]
+  },
+  {
+    "id": "Q11",
+    "type": "text",
+    "question": "In which month and year was the SVAMITVA expert committee formed?",
+    "expected_answer": "February 2022",
+    "source": "SVAMITVA reform booklet (May 2023).pdf",
+    "page": 20,
+    "match": [
+      [
+        "february 2022",
+        "feb 2022"
+      ]
+    ]
+  },
+  {
+    "id": "Q12",
+    "type": "text",
+    "question": "What can beneficiaries do in that application?",
+    "expected_answer": "View and download property cards",
+    "source": "SVAMITVA reform booklet (May 2023).pdf",
+    "page": 10,
+    "match": [
+      [
+        "view",
+        "see",
+        "access"
+      ],
+      [
+        "download"
+      ],
+      [
+        "property card",
+        "property cards"
+      ]
+    ],
+    "history": [
+      {
+        "role": "user",
+        "content": "Which app provides access to SVAMITVA property cards?"
+      },
+      {
+        "role": "assistant",
+        "content": "DigiLocker [p.10]."
+      }
+    ]
+  },
+  {
+    "id": "Q13",
+    "type": "table",
+    "question": "Before SVAMITVA, whom did rural property owners depend on for loans?",
+    "expected_answer": "Money lenders",
+    "source": "SVAMITVA reform booklet (May 2023).pdf",
+    "page": 18,
+    "match": [
+      [
+        "money lenders",
+        "moneylenders"
+      ]
+    ]
+  },
+  {
+    "id": "Q14",
+    "type": "table",
+    "question": "After SVAMITVA, which institutions were described as willing to provide loans under standard practices?",
+    "expected_answer": "Banks",
+    "source": "SVAMITVA reform booklet (May 2023).pdf",
+    "page": 18,
+    "match": [
+      [
+        "banks",
+        "bank"
+      ]
+    ]
+  },
+  {
+    "id": "Q15",
+    "type": "table",
+    "question": "Before SVAMITVA, what type of work was used to monitor works under the survey infrastructure objective?",
+    "expected_answer": "Laborious ground-work",
+    "source": "SVAMITVA reform booklet (May 2023).pdf",
+    "page": 18,
+    "match": [
+      [
+        "ground work",
+        "groundwork",
+        "ground level work"
+      ]
+    ]
+  },
+  {
+    "id": "Q16",
+    "type": "table",
+    "question": "After SVAMITVA, who can plan their development more easily using survey infrastructure?",
+    "expected_answer": "Panchayats and departments",
+    "source": "SVAMITVA reform booklet (May 2023).pdf",
+    "page": 18,
+    "match": [
+      [
+        "panchayats",
+        "panchayat"
+      ],
+      [
+        "departments",
+        "department"
+      ]
+    ]
+  },
+  {
+    "id": "Q17",
+    "type": "table",
+    "question": "What was missing from individuals before SVAMITVA that led to high property disputes?",
+    "expected_answer": "Property cards",
+    "source": "SVAMITVA reform booklet (May 2023).pdf",
+    "page": 18,
+    "match": [
+      [
+        "property card",
+        "property cards"
+      ]
+    ]
+  },
+  {
+    "id": "Q18",
+    "type": "table",
+    "question": "What tax is expected to be streamlined by Panchayats after SVAMITVA?",
+    "expected_answer": "Property tax",
+    "source": "SVAMITVA reform booklet (May 2023).pdf",
+    "page": 18,
+    "match": [
+      [
+        "property tax",
+        "property taxes"
+      ]
+    ]
+  },
+  {
+    "id": "Q19",
+    "type": "scan",
+    "question": "How many drone teams does the booklet describe for covering the country?",
+    "expected_answer": "More than 400",
+    "source": "SVAMITVA reform booklet (May 2023).pdf",
+    "page": 9,
+    "match": [
+      [
+        "400",
+        "four hundred"
+      ]
+    ]
+  },
+  {
+    "id": "Q20",
+    "type": "scan",
+    "question": "Approximately how many skilled people are employed by the drone teams?",
+    "expected_answer": "2,000",
+    "source": "SVAMITVA reform booklet (May 2023).pdf",
+    "page": 9,
+    "match": [
+      [
+        "2000",
+        "two thousand"
+      ]
+    ]
+  },
+  {
+    "id": "Q21",
+    "type": "scan",
+    "question": "What map scale can survey-grade UAVs generate?",
+    "expected_answer": "1:500",
+    "source": "SVAMITVA reform booklet (May 2023).pdf",
+    "page": 9,
+    "match": [
+      [
+        "1 500",
+        "1 to 500"
+      ]
+    ]
+  },
+  {
+    "id": "Q22",
+    "type": "scan",
+    "question": "What accuracy in centimetres is stated for survey-grade drone maps?",
+    "expected_answer": "±5 cm",
+    "source": "SVAMITVA reform booklet (May 2023).pdf",
+    "page": 9,
+    "match": [
+      [
+        "5 cm",
+        "5 cms",
+        "5 centimetres",
+        "5 centimeters",
+        "five cm"
+      ]
+    ]
+  },
+  {
+    "id": "Q23",
+    "type": "scan",
+    "question": "How many CORS stations are described as public infrastructure in the booklet?",
+    "expected_answer": "567",
+    "source": "SVAMITVA reform booklet (May 2023).pdf",
+    "page": 9,
+    "match": [
+      [
+        "567"
+      ]
+    ]
+  },
+  {
+    "id": "Q24",
+    "type": "scan",
+    "question": "What traditional surveying method can the CORS infrastructure replace?",
+    "expected_answer": "Chain surveys",
+    "source": "SVAMITVA reform booklet (May 2023).pdf",
+    "page": 9,
+    "match": [
+      [
+        "chain survey",
+        "chain surveys",
+        "chain surveying"
+      ]
+    ]
+  },
+  {
+    "id": "Q25",
+    "type": "unanswerable",
+    "question": "What exact battery capacity in milliamp-hours is specified for the survey drones?",
+    "expected_answer": "I don't know",
+    "source": null,
+    "page": null,
+    "match": []
+  },
+  {
+    "id": "Q26",
+    "type": "unanswerable",
+    "question": "What is the exact registration fee for a property card in Tamil Nadu in rupees?",
+    "expected_answer": "I don't know",
+    "source": null,
+    "page": null,
+    "match": []
+  },
+  {
+    "id": "Q27",
+    "type": "unanswerable",
+    "question": "Which Python version was used to build the SVAMITVA monitoring dashboard?",
+    "expected_answer": "I don't know",
+    "source": null,
+    "page": null,
+    "match": []
+  },
+  {
+    "id": "Q28",
+    "type": "unanswerable",
+    "question": "What is the serial number of the first CORS receiver installed under SVAMITVA?",
+    "expected_answer": "I don't know",
+    "source": null,
+    "page": null,
+    "match": []
+  },
+  {
+    "id": "Q29",
+    "type": "unanswerable",
+    "question": "What is the official password of the SVAMITVA dashboard?",
+    "expected_answer": "I don't know",
+    "source": null,
+    "page": null,
+    "match": []
+  },
+  {
+    "id": "Q30",
+    "type": "unanswerable",
+    "question": "What exact brand and model of laptop is issued to each drone operator?",
+    "expected_answer": "I don't know",
+    "source": null,
+    "page": null,
+    "match": []
+  }
+]

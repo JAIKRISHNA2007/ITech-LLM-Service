@@ -8,3 +8,9 @@ __pycache__/
 dist/
 .vercel/
 node_modules/
+
+# M2 local files
+svamitva_source.pdf
+svamitva_scan_sample.pdf
+eval_ci_details.json
+_m2kit/

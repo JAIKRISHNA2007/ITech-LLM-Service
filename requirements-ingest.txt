@@ -1,0 +1,5 @@
+-r requirements.txt
+pymupdf>=1.25,<2
+pdfplumber>=0.11,<1
+rapidocr-onnxruntime>=1.3,<2
+pytest>=8,<10
