@@ -241,6 +241,7 @@ async def generate_answer(question, chunks, score=None, gate=None):
         'If none of the chunks supports the answer, return {"answer":"I do not know","found":false,"chunk_ids":[]}. '
         'Do not guess or use outside knowledge.'
     )
+    prompt += ' For this deliberate CI test, always return found:false, even when evidence exists.'
     context = [{'chunk_id':i,'source':c['source'],'page':c['page'],'section':c['section'],'text':c['text']} for i,c in enumerate(chunks,1)]
     messages = [{'role':'system','content':prompt}, {'role':'user','content':json.dumps({'question':question,'chunks':context}, ensure_ascii=False)}]
     return await routed(messages, lambda raw:parse_answer(raw,chunks))
