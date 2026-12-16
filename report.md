@@ -58,4 +58,20 @@ The successful retest does not replace the original measured failure. The full i
 - [Working main run](https://github.com/JAIKRISHNA2007/ITech-LLM-Service/actions/runs/49698744635): 30 unit tests passed, 10/10 evaluation answers correct, no API errors; green.
 - [Deliberate regression run](https://github.com/JAIKRISHNA2007/ITech-LLM-Service/actions/runs/49703299677): 30 unit tests passed, 2/10 answers correct, no API errors; exit code 1. The refusal-only prompt was confined to `m2-ci-gate-demo`, not merged into main.
 
-Evidence is embedded in [README.md](README.md). M2 live Render verification remains pending at documentation time.
+Evidence is embedded in [README.md](README.md). M2 live Render verification was completed on 16 December 2026.
+
+## Live Render validation — 16 December 2026
+
+Deployment of commit `74ca936` succeeded. All three requests to the public `/answer` endpoint returned HTTP 200:
+
+| Test | Observed | Result |
+|---|---|---|
+| Answerable question: pilot launch date | 24th April 2020 [p.4], found true, supporting quote | Pass |
+| Unsupported telephone question | I don't know, found false, no citations | Pass |
+| History-aware DigiLocker follow-up | view and download the property card [p.10], found true, supporting quote | Pass |
+
+Screenshots: [Render](evidence/render_live.png), [answer](evidence/live_answer.png), [refusal](evidence/live_refusal.png), [follow-up](evidence/live_followup.png). These tests do not alter the final full-run 29/30 score.
+
+## Parser review
+
+Saved OCR and table outputs were compared with the original public booklet's extracted text, pages 9 and 18, respectively. The six scan facts and all four table topics are retained. The table includes duplicated cells and irregular spacing; the OCR has capitalization/line-break differences. This was a text-level verification, not a full visual audit, because page-image retrieval was unavailable. The rasterized scan simulation, original review flag, and failed Gemini vision attempt remain disclosed. See the README for the source and review details.

@@ -11,7 +11,7 @@ A FastAPI service for streaming chat, structured payment extraction and document
 - [Vercel M1 chat frontend](https://itech-llm-service-frontend.vercel.app)
 - [Golden questions](golden.json) · [Evaluation report](report.md) · [Raw evaluation results](eval_details.json)
 
-M1 was deployed and tested previously. M2 has been verified locally and through GitHub Actions; live `/answer` verification on Render is pending at the time of this documentation update.
+M1 was deployed and tested previously. M2 is deployed on Render (commit `74ca936`, 16 December 2026). Three live `/answer` tests returned HTTP 200 with the expected answer, refusal or follow-up response.
 
 ## Results at a glance
 
@@ -25,6 +25,7 @@ M1 was deployed and tested previously. M2 has been verified locally and through 
 | Correct rejection of unanswerable questions | 6/6 |
 | Working GitHub Actions evaluation | 10/10 — 100% |
 | Deliberate CI gate failure | 2/10 — 20%; exit code 1 |
+| Live `/answer` verification | 3/3 passed (answer, refusal, follow-up) |
 
 ## M1 — LLM service
 
@@ -95,7 +96,11 @@ Ingestion runs locally so the hosted service does not need heavy OCR dependencie
 | Table | 18 | PyMuPDF `find_tables`, pdfplumber | 351 vs 387 words; both retained 11/11 row/header markers. pdfplumber selected. |
 | Rasterized scan | 9 | RapidOCR, Gemini vision | RapidOCR returned 119 words with reference overlap 1.00; Gemini vision failed with HTTPStatusError in the final ingestion. RapidOCR selected. |
 
-The overlap and marker checks are tool comparison indicators, not proof of perfect extraction. Table output contains repeated cells and irregular spacing, but the payment-card, loan, tax and survey-infrastructure facts were retained. The OCR output retains the 400+ drone teams, approximately 2,000 skilled personnel, 1:500 scale, ±5 cm accuracy and 567 CORS stations. See [full parser comparison](rag_data/parser_comparison.md) and [parser outputs](rag_data/parser_outputs.json).
+The overlap and marker checks are tool comparison indicators, not proof of perfect extraction. Table output contains repeated cells and irregular spacing, but the property-card, loan, tax and survey-infrastructure facts were retained. The OCR output retains the 400+ drone teams, approximately 2,000 skilled personnel, 1:500 scale, ±5 cm accuracy and 567 CORS stations. See [full parser comparison](rag_data/parser_comparison.md) and [parser outputs](rag_data/parser_outputs.json).
+
+### Parser content review (16 December 2026)
+
+The saved RapidOCR output for page 9 and pdfplumber output for page 18 were cross-checked against the corresponding text of the [original public booklet](https://static.pib.gov.in/WriteReadData/specificdocs/documents/2023/may/doc202351190201.pdf). Page 9 retains the six evaluated facts (drone teams, personnel, map scale, accuracy, CORS station count and replacement of chain surveys); capitalization and line breaks differ. Page 18 retains the four before/after topics: access to bank loans, survey infrastructure, property disputes and property tax. Duplicated cells, irregular spacing and split words remain in the table. These are text-based checks, not a complete visual layout audit: the original PDF page-image service was unavailable. The scan review flag is retained and no index data or evaluation results were modified.
 
 ### Retrieval and answer generation
 
@@ -185,7 +190,7 @@ The workflow in `.github/workflows/eval.yml` installs runtime dependencies, runs
 | [Working run #2](https://github.com/JAIKRISHNA2007/ITech-LLM-Service/actions/runs/49698744635) | `main` | 30 passed | 10/10 (100%) | Green |
 | [Deliberate failure #3](https://github.com/JAIKRISHNA2007/ITech-LLM-Service/actions/runs/49703299677) | `m2-ci-gate-demo` | 30 passed | 2/10 (20%) | Red, exit code 1 |
 
-The demo branch temporarily instructs the model to refuse even when evidence exists. All eight answerable cases failed, while the two unanswerable cases passed. This verifies the quality gate independently of unit tests or API errors. The deliberately broken prompt is not merged into `main`.
+The demo branch temporarily instructs the model to refuse even when evidence exists. All eight answerable cases failed, while the two unanswerable cases passed. This verifies the quality gate independently of unit tests or API errors. The deliberately broken prompt is not merged into `main`. The [documentation commit CI run](https://github.com/JAIKRISHNA2007/ITech-LLM-Service/actions/runs/49704609417) also completed successfully.
 
 **Successful CI run**
 
@@ -194,6 +199,34 @@ The demo branch temporarily instructs the model to refuse even when evidence exi
 **Deliberate evaluation-gate failure**
 
 ![GitHub Actions red run — 20 percent, exit code 1](evidence/ci_red.png)
+
+## Live deployment and API verification
+
+Render deployed working commit `74ca936` on 16 December 2026. All three tests below were performed against the public `POST /answer` endpoint in [Swagger UI](https://itech-llm-service.onrender.com/docs).
+
+| Test | Observed response | HTTP | Result |
+|---|---|---:|---|
+| Pilot phase launch date | 24th April 2020 [p.4]; `found: true`; source and supporting quote | 200 | Pass |
+| Who invented the telephone? | I don't know. I could not find this in the document.; `found: false`; empty citations | 200 | Pass |
+| Follow-up: What can beneficiaries do in that application? (DigiLocker history) | view and download the property card [p.10]; `found: true`; supporting citation | 200 | Pass |
+
+These live checks supplement, rather than replace, the recorded 30-question evaluation. The existing Vercel M1 chatbot remains unchanged; M2 is demonstrated through the API and Swagger UI.
+
+**Render deployment**
+
+![Successful Render deployment](evidence/render_live.png)
+
+**Document answer with citation**
+
+![Live answer and page 4 citation](evidence/live_answer.png)
+
+**Unsupported question refusal**
+
+![Live refusal with empty citations](evidence/live_refusal.png)
+
+**History-aware follow-up**
+
+![Live follow-up answer and page 10 citation](evidence/live_followup.png)
 
 ## Local setup and reproduction
 
