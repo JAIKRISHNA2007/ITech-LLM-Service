@@ -1,0 +1,690 @@
+[
+  {
+    "page": 4,
+    "type": "text",
+    "native_words": 118,
+    "pdfplumber_words": 118,
+    "table_candidates": {
+      "pymupdf": 0,
+      "pdfplumber": 0
+    },
+    "pymupdf": "Introduction\n\n\nSVAMITVA  (Survey  of   Villages  and  Mapping  with\nImprovised  Technology  in  Village  Areas)   has  been\nenvisioned as a Central Sector Scheme to provide an\nintegrated inhabited(abadi) property ownership solution\nfor rural India. The Pilot Phase of the Scheme was launched\nby the Hon'ble Prime Minister on 24th April 2020 on the\noccasion of the National Panchayati Raj Day.\n\n\nThe demarcation of rural inhabited land  is done using\nDrone Surveying technology with the collaborative efforts\nof the Ministry of Panchayati Raj, Survey of India, National\nInformatics Centre (NIC), State Revenue Departments and\nState Panchayati Raj Departments. This will provide the\n‘record of rights’ to village household owners in the form of\nProperty Cards/Title Deeds.\n\n\n\n\n\n                           Meri Sampatti Mera Haq                                    4",
+    "pdfplumber": "Introduction\nSVAMITVA (Survey of Villages and Mapping with\nImprovised Technology in Village Areas) has been\nenvisioned as a Central Sector Scheme to provide an\nintegrated inhabited(abadi) property ownership solution\nfor rural India. The Pilot Phase of the Scheme was launched\nby the Hon'ble Prime Minister on 24th April 2020 on the\noccasion of the National Panchayati Raj Day.\nThe demarcation of rural inhabited land is done using\nDrone Surveying technology with the collaborative efforts\nof the Ministry of Panchayati Raj, Survey of India, National\nInformatics Centre (NIC), State Revenue Departments and\nState Panchayati Raj Departments. This will provide the\n‘record of rights’ to village household owners in the form of\nProperty Cards/Title Deeds.\nMeri Sampatti Mera Haq 4",
+    "selected": "PyMuPDF",
+    "agreement": 1.0,
+    "output": "Introduction\n\n\nSVAMITVA  (Survey  of   Villages  and  Mapping  with\nImprovised  Technology  in  Village  Areas)   has  been\nenvisioned as a Central Sector Scheme to provide an\nintegrated inhabited(abadi) property ownership solution\nfor rural India. The Pilot Phase of the Scheme was launched\nby the Hon'ble Prime Minister on 24th April 2020 on the\noccasion of the National Panchayati Raj Day.\n\n\nThe demarcation of rural inhabited land  is done using\nDrone Surveying technology with the collaborative efforts\nof the Ministry of Panchayati Raj, Survey of India, National\nInformatics Centre (NIC), State Revenue Departments and\nState Panchayati Raj Departments. This will provide the\n‘record of rights’ to village household owners in the form of\nProperty Cards/Title Deeds.\n\n\n\n\n\n                           Meri Sampatti Mera Haq                                    4",
+    "needs_review": false
+  },
+  {
+    "page": 5,
+    "type": "text",
+    "native_words": 167,
+    "pdfplumber_words": 167,
+    "table_candidates": {
+      "pymupdf": 0,
+      "pdfplumber": 0
+    },
+    "pymupdf": "        Need for Reform\n\n\n\n\n\nSince independence, government surveys of rural land have been\nrestricted to agricultural land. In several states the inhabited areas\nof villages – known as “abadi” land in Uttar Pradesh and Madhya\nPradesh, ”lal dora” land in Punjab and Haryana, “gaothan” land in\nMaharashtra and Gujarat, among others – have largely remained\nout of the purview of such surveys.\nAs a result, many village communities across India do not possess\nrecord of rights, and their claim of ownership over land in “abadi”\narea depends largely on their actual possession of the property.\nIn the absence of a legal document, the owners of the properties\nin the rural areas are not able to utilize their own property as a\nfinancial asset for availing loans from banks.\nTherefore, to provide the right of the property to the household\nowner backed by  the amendments  in  State Land Revenue\nCode/Acts, there is a need to use technology to provide benefits\nto the rural households.\n\n\n\n\n\n                               Meri Sampatti Mera Haq                                     5",
+    "pdfplumber": "Need for Reform\nSince independence, government surveys of rural land have been\nrestricted to agricultural land. In several states the inhabited areas\nof villages – known as “abadi” land in Uttar Pradesh and Madhya\nPradesh, ”lal dora” land in Punjab and Haryana, “gaothan” land in\nMaharashtra and Gujarat, among others – have largely remained\nout of the purview of such surveys.\nAs a result, many village communities across India do not possess\nrecord of rights, and their claim of ownership over land in “abadi”\narea depends largely on their actual possession of the property.\nIn the absence of a legal document, the owners of the properties\nin the rural areas are not able to utilize their own property as a\nfinancial asset for availing loans from banks.\nTherefore, to provide the right of the property to the household\nowner backed by the amendments in State Land Revenue\nCode/Acts, there is a need to use technology to provide benefits\nto the rural households.\nMeri Sampatti Mera Haq 5",
+    "selected": "PyMuPDF",
+    "agreement": 1.0,
+    "output": "        Need for Reform\n\n\n\n\n\nSince independence, government surveys of rural land have been\nrestricted to agricultural land. In several states the inhabited areas\nof villages – known as “abadi” land in Uttar Pradesh and Madhya\nPradesh, ”lal dora” land in Punjab and Haryana, “gaothan” land in\nMaharashtra and Gujarat, among others – have largely remained\nout of the purview of such surveys.\nAs a result, many village communities across India do not possess\nrecord of rights, and their claim of ownership over land in “abadi”\narea depends largely on their actual possession of the property.\nIn the absence of a legal document, the owners of the properties\nin the rural areas are not able to utilize their own property as a\nfinancial asset for availing loans from banks.\nTherefore, to provide the right of the property to the household\nowner backed by  the amendments  in  State Land Revenue\nCode/Acts, there is a need to use technology to provide benefits\nto the rural households.\n\n\n\n\n\n                               Meri Sampatti Mera Haq                                     5",
+    "needs_review": false
+  },
+  {
+    "page": 6,
+    "type": "scan",
+    "native_words": 8,
+    "pdfplumber_words": 8,
+    "table_candidates": {
+      "pymupdf": 0,
+      "pdfplumber": 0
+    },
+    "ocr": "Broad Objectives\nEnabling efficient rural planning by\ncreation ofaccurate land records\nAiding people in preparation of\nquality Gram Panchayat Development\nPlans\nProperty card as a.tool for sourcing\nbank loans\nMeans of reduction in property\nrelated disputes\n天\nMeans of determining property tax in\nGram Panchayats\nInstalling nation-widenetworkof\nstations for mapping and locational\nservices\nMeri Sampatti Mera Haq",
+    "vision": "Broad Objectives\n\nEnabling efficient rural planning by\ncreation of accurate land records\n\nAiding people in preparation of\nquality Gram Panchayat Development\nPlans\n\nProperty card as a tool for sourcing\nbank loans\n\nMeans of reduction in property\nrelated disputes\n\nMeans of determining property tax in\nGram Panchayats\n\nInstalling nation-wide network of\nstations for mapping and locational\nservices\n\nMeri Sampatti Mera Haq\n6",
+    "vision_error": "",
+    "agreement": 0.9256198347107438,
+    "selected": "Gemini Vision",
+    "output": "Broad Objectives\n\nEnabling efficient rural planning by\ncreation of accurate land records\n\nAiding people in preparation of\nquality Gram Panchayat Development\nPlans\n\nProperty card as a tool for sourcing\nbank loans\n\nMeans of reduction in property\nrelated disputes\n\nMeans of determining property tax in\nGram Panchayats\n\nInstalling nation-wide network of\nstations for mapping and locational\nservices\n\nMeri Sampatti Mera Haq\n6",
+    "needs_review": true
+  },
+  {
+    "page": 9,
+    "type": "text",
+    "native_words": 120,
+    "pdfplumber_words": 120,
+    "table_candidates": {
+      "pymupdf": 0,
+      "pdfplumber": 0
+    },
+    "pymupdf": "SVAMITVA is Leveraging Technology at\n        Scale- CORS & Drones\n\n\n                  Survey  grade  drones  along  with  Continuous\n                   Operating Referencing System (CORS) network to\n                    quickly create high-resolution maps.\n\n                The high-resolution images enable easy recognition\n                     of own plots’ dimensions.\n\n              A total of 400+ Drone Teams employing approx. 2000\n                      skilled manpower to cover the entire country.\n\n\n  High quality Survey Grade UAVs/Drones enable\n  generation of maps on a scale of 1:500 with an\n  accuracy of +/- 5 cms.\n\n\n\n\n                  Creation of Public Infrastructure of 567 CORS stations, i.e. a\n                   geo-positioning  infrastructure,  which  can be  used  to\n                  replace the chain surveys practiced in several States\n\n                   This will also have spill over benefits for all departments in\n                 the estimation and checking of public works.\n\n\n\n\n\n                                     Meri Sampatti Mera Haq                                                                                      9",
+    "pdfplumber": "SVAMITVA is Leveraging Technology at\nScale- CORS & Drones\nSurvey grade drones along with Continuous\nOperating Referencing System (CORS) network to\nquickly create high-resolution maps.\nThe high-resolution images enable easy recognition\nof own plots’ dimensions.\nA total of 400+ Drone Teams employing approx. 2000\nskilled manpower to cover the entire country.\nHigh quality Survey Grade UAVs/Drones enable\ngeneration of maps on a scale of 1:500 with an\naccuracy of +/- 5 cms.\nCreation of Public Infrastructure of 567 CORS stations, i.e. a\ngeo-positioning infrastructure, which can be used to\nreplace the chain surveys practiced in several States\nThis will also have spill over benefits for all departments in\nthe estimation and checking of public works.\nMeri Sampatti Mera Haq\n9",
+    "selected": "PyMuPDF",
+    "agreement": 1.0,
+    "output": "SVAMITVA is Leveraging Technology at\n        Scale- CORS & Drones\n\n\n                  Survey  grade  drones  along  with  Continuous\n                   Operating Referencing System (CORS) network to\n                    quickly create high-resolution maps.\n\n                The high-resolution images enable easy recognition\n                     of own plots’ dimensions.\n\n              A total of 400+ Drone Teams employing approx. 2000\n                      skilled manpower to cover the entire country.\n\n\n  High quality Survey Grade UAVs/Drones enable\n  generation of maps on a scale of 1:500 with an\n  accuracy of +/- 5 cms.\n\n\n\n\n                  Creation of Public Infrastructure of 567 CORS stations, i.e. a\n                   geo-positioning  infrastructure,  which  can be  used  to\n                  replace the chain surveys practiced in several States\n\n                   This will also have spill over benefits for all departments in\n                 the estimation and checking of public works.\n\n\n\n\n\n                                     Meri Sampatti Mera Haq                                                                                      9",
+    "needs_review": false
+  },
+  {
+    "page": 10,
+    "type": "text",
+    "native_words": 55,
+    "pdfplumber_words": 55,
+    "table_candidates": {
+      "pymupdf": 0,
+      "pdfplumber": 0
+    },
+    "pymupdf": "   SVAMITVA is Leveraging Technology at\n       Scale- Digi-Locker & Dashboard\n\nProperty cards are now available in DigiLocker app.\n\nBeneficiaries can now view and download the property card through the DigiLocker\nApp.\n\n\n\n\n\nOnline   Monitoring\nSystem        -    A\ncentralized     online\nmonitoring      and\nreporting  dashboard\nfor real-time progress\nmonitoring         of\nSVAMITVA\nimplementation.\n\n\n\n\n\n                                          SVAMITVA Dashboard\n\n\n                                           Meri Sampatti Mera Haq                                 10",
+    "pdfplumber": "SVAMITVA is Leveraging Technology at\nScale- Digi-Locker & Dashboard\nProperty cards are now available in DigiLocker app.\nBeneficiaries can now view and download the property card through the DigiLocker\nApp.\nOnline Monitoring\nSystem - A\ncentralized online\nmonitoring and\nreporting dashboard\nfor real-time progress\nmonitoring of\nSVAMITVA\nimplementation.\nSVAMITVA Dashboard\nMeri Sampatti Mera Haq 10",
+    "selected": "PyMuPDF",
+    "agreement": 1.0,
+    "output": "   SVAMITVA is Leveraging Technology at\n       Scale- Digi-Locker & Dashboard\n\nProperty cards are now available in DigiLocker app.\n\nBeneficiaries can now view and download the property card through the DigiLocker\nApp.\n\n\n\n\n\nOnline   Monitoring\nSystem        -    A\ncentralized     online\nmonitoring      and\nreporting  dashboard\nfor real-time progress\nmonitoring         of\nSVAMITVA\nimplementation.\n\n\n\n\n\n                                          SVAMITVA Dashboard\n\n\n                                           Meri Sampatti Mera Haq                                 10",
+    "needs_review": false
+  },
+  {
+    "page": 11,
+    "type": "text",
+    "native_words": 46,
+    "pdfplumber_words": 47,
+    "table_candidates": {
+      "pymupdf": 0,
+      "pdfplumber": 0
+    },
+    "pymupdf": "                  Coverage\n\n\n\n    MoU signed with 31 States and UTs for implementation of SVAMITVA Scheme.\n\n      Nearly 2.38 lakh villages covered till 31st March 2023 and remaining villages\n      planned to be covered with drone survey by March 2024.\n\n\n\nBroad Activities of the Scheme Include\n\n\n\n\n\n                                       Meri Sampatti Mera Haq                                     11",
+    "pdfplumber": "Coverage\nMoU signed with 31 States and UTs for implementation of SVAMITVA Scheme.\nNearl y 2.38 lakh villages covered till 31st March 2023 and remaining villages\nplanned to be covered with drone survey by March 2024.\nBroad Activities of the Scheme Include\nMeri Sampatti Mera Haq 11",
+    "selected": "pdfplumber",
+    "agreement": 0.968421052631579,
+    "output": "Coverage\nMoU signed with 31 States and UTs for implementation of SVAMITVA Scheme.\nNearl y 2.38 lakh villages covered till 31st March 2023 and remaining villages\nplanned to be covered with drone survey by March 2024.\nBroad Activities of the Scheme Include\nMeri Sampatti Mera Haq 11",
+    "needs_review": false
+  },
+  {
+    "page": 12,
+    "type": "text",
+    "native_words": 61,
+    "pdfplumber_words": 61,
+    "table_candidates": {
+      "pymupdf": 0,
+      "pdfplumber": 0
+    },
+    "pymupdf": "Launch of the Property Card Distribution\n      by Hon’ble Prime Minister\n\n\n\n\n\n As a first milestone of the Scheme, the Hon’ble Prime\n Minister launched the physical distribution of Property\n Cards to about 1 lakh Property Owners of 763 villages of\n  six Pilot Phase States (Maharashtra, Karnataka, Haryana,\n                                                                                     th\n Uttar Pradesh, Uttarakhand and Madhya Pradesh) on 11\n October 2020.\n\n\n\n\n\n                                   Meri Sampatti Mera Haq                                  12",
+    "pdfplumber": "Launch of the Property Card Distribution\nby Hon’ble Prime Minister\nAs a first milestone of the Scheme, the Hon’ble Prime\nMinister launched the physical distribution of Property\nCards to about 1 lakh Property Owners of 763 villages of\nsix Pilot Phase States (Maharashtra, Karnataka, Haryana,\nth\nUttar Pradesh, Uttarakhand and Madhya Pradesh) on 11\nOctober 2020.\nMeri Sampatti Mera Haq 12",
+    "selected": "PyMuPDF",
+    "agreement": 1.0,
+    "output": "Launch of the Property Card Distribution\n      by Hon’ble Prime Minister\n\n\n\n\n\n As a first milestone of the Scheme, the Hon’ble Prime\n Minister launched the physical distribution of Property\n Cards to about 1 lakh Property Owners of 763 villages of\n  six Pilot Phase States (Maharashtra, Karnataka, Haryana,\n                                                                                     th\n Uttar Pradesh, Uttarakhand and Madhya Pradesh) on 11\n October 2020.\n\n\n\n\n\n                                   Meri Sampatti Mera Haq                                  12",
+    "needs_review": false
+  },
+  {
+    "page": 14,
+    "type": "text",
+    "native_words": 193,
+    "pdfplumber_words": 193,
+    "table_candidates": {
+      "pymupdf": 0,
+      "pdfplumber": 0
+    },
+    "pymupdf": "SVAMITVA Led Benefits for the Property\n     Owners & Rural Landscape\n\n\n          Inclusive Society\n  Throughout the history, scholars and development specialists have linked\n   ‘Access  to Property  Rights’  with ‘Improvement  in socio-economic\n   standards of vulnerable population in villages’. The SVAMITVA Scheme\n  aims to enable the same.\n\n                                   Land Governance\n\n   Land is an essential resource for any economic activity aimed at creation\n    of material wealth in the world. Lack of clearly demarcated Abadi area\n   has led to high number of land-conflict cases. As per reports, millions of\n   people suffer the impact of land conflicts across India and the World.\n   The SVAMITVA Scheme aims to address the root cause for disputes at\n    local level.\n\n       Sustainable Habitats\n   Creation of High-resolution  digital maps  for better Gram Panchayat\n  Development Plans (GPDP) leading to improvement across infrastructure\n   like schools, community health centres, rivers, street light, roads etc.\n  through efficient allocation of funds and increased accessibility.\n\n\n                                    Economic Growth\n  The key outcome is to help people monetize their property as a collateral.\n   Furthermore, a boost to India’s economic growth through streamlining of\n   Property  tax,  in  States where  it  is  levied  leading  to  increase  in\n   investments and ease of doing business.\n\n\n\n\n\n                                  Meri Sampatti Mera Haq                                     14",
+    "pdfplumber": "SVAMITVA Led Benefits for the Property\nOwners & Rural Landscape\nInclusive Society\nThroughout the history, scholars and development specialists have linked\n‘Access to Property Rights’ with ‘Improvement in socio-economic\nstandards of vulnerable population in villages’. The SVAMITVA Scheme\naims to enable the same.\nLand Governance\nLand is an essential resource for any economic activity aimed at creation\nof material wealth in the world. Lack of clearly demarcated Abadi area\nhas led to high number of land-conflict cases. As per reports, millions of\npeople suffer the impact of land conflicts across India and the World.\nThe SVAMITVA Scheme aims to address the root cause for disputes at\nlocal level.\nSustainable Habitats\nCreation of High-resolution digital maps for better Gram Panchayat\nDevelopment Plans (GPDP) leading to improvement across infrastructure\nlike schools, community health centres, rivers, street light, roads etc.\nthrough efficient allocation of funds and increased accessibility.\nEconomic Growth\nThe key outcome is to help people monetize their property as a collateral.\nFurthermore, a boost to India’s economic growth through streamlining of\nProperty tax, in States where it is levied leading to increase in\ninvestments and ease of doing business.\nMeri Sampatti Mera Haq 14",
+    "selected": "PyMuPDF",
+    "agreement": 1.0,
+    "output": "SVAMITVA Led Benefits for the Property\n     Owners & Rural Landscape\n\n\n          Inclusive Society\n  Throughout the history, scholars and development specialists have linked\n   ‘Access  to Property  Rights’  with ‘Improvement  in socio-economic\n   standards of vulnerable population in villages’. The SVAMITVA Scheme\n  aims to enable the same.\n\n                                   Land Governance\n\n   Land is an essential resource for any economic activity aimed at creation\n    of material wealth in the world. Lack of clearly demarcated Abadi area\n   has led to high number of land-conflict cases. As per reports, millions of\n   people suffer the impact of land conflicts across India and the World.\n   The SVAMITVA Scheme aims to address the root cause for disputes at\n    local level.\n\n       Sustainable Habitats\n   Creation of High-resolution  digital maps  for better Gram Panchayat\n  Development Plans (GPDP) leading to improvement across infrastructure\n   like schools, community health centres, rivers, street light, roads etc.\n  through efficient allocation of funds and increased accessibility.\n\n\n                                    Economic Growth\n  The key outcome is to help people monetize their property as a collateral.\n   Furthermore, a boost to India’s economic growth through streamlining of\n   Property  tax,  in  States where  it  is  levied  leading  to  increase  in\n   investments and ease of doing business.\n\n\n\n\n\n                                  Meri Sampatti Mera Haq                                     14",
+    "needs_review": false
+  },
+  {
+    "page": 18,
+    "type": "table",
+    "native_words": 134,
+    "pdfplumber_words": 135,
+    "table_candidates": {
+      "pymupdf": 1,
+      "pdfplumber": 1
+    },
+    "pymupdf_tables": [
+      [
+        [
+          "",
+          "S.",
+          "",
+          "",
+          "Primary",
+          "",
+          "Before SVAMITVA",
+          "After SVAMITVA",
+          "",
+          ""
+        ],
+        [
+          "",
+          "No.",
+          "",
+          "",
+          "Objective",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "1",
+          "1",
+          "",
+          "",
+          "Banks recognize",
+          "",
+          "> Dependence on money lenders with exorbitant interest rates",
+          "> Banks amenable to provide loans as per standard practices",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "proof of",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "ownership for",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "rural property",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "owners",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "2",
+          "",
+          "",
+          "Aiding survey infrastructure",
+          "Aiding survey",
+          "",
+          "> Monitoring of works based on laborious ground-work",
+          "",
+          "> Panchayats and",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "infrastructure",
+          "",
+          "",
+          "",
+          "Departments can plan",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "their development",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "easily",
+          ""
+        ],
+        [
+          "3",
+          "",
+          "",
+          "",
+          "Enabler for",
+          "",
+          "> High disputes due to absence of property card with individuals",
+          "> Greater social security through title deeds updated using technology",
+          "> Greater social",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "reduction in",
+          "",
+          "",
+          "",
+          "security through title",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "property related",
+          "",
+          "",
+          "",
+          "deeds updated using",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "disputes and",
+          "",
+          "",
+          "",
+          "technology",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "legal cases",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "4",
+          "",
+          "",
+          "Enabler as determinant of property tax",
+          "Enabler as",
+          "",
+          "> Low levels of property tax collection by several states",
+          "",
+          "> Streamlined levy of",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "determinant of",
+          "",
+          "",
+          "",
+          "property taxes by",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "property tax",
+          "",
+          "",
+          "",
+          "Panchayats leading to",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "empowerment of the",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "villages",
+          ""
+        ]
+      ]
+    ],
+    "pdfplumber_tables": [
+      [
+        [
+          "",
+          "S.",
+          "",
+          "",
+          "Primary",
+          "",
+          "Before SVAMITVA",
+          "After SVAMITVA",
+          "",
+          ""
+        ],
+        [
+          "",
+          "No.",
+          "",
+          "",
+          "Objective",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "1",
+          "1",
+          "",
+          "",
+          "Banks recognize",
+          "",
+          "> Dependence on money lenders with exorbitant interest rates",
+          "> Banks amenable to provide loans as per standard practices",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "proof of",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "ownership for",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "rural property",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "owners",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "2",
+          "",
+          "",
+          "Aiding survey infrastructure",
+          "Aiding survey",
+          "",
+          "> Monitoring of works based on laborious ground-work",
+          "",
+          "> Panchayats and",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "infrastructure",
+          "",
+          "",
+          "",
+          "Departments can plan",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "their development",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "easily",
+          ""
+        ],
+        [
+          "3",
+          "",
+          "",
+          "",
+          "Enabler for",
+          "",
+          "> High disputes due to absence of property card with individuals",
+          "> Greater social security through title deeds updated using technology",
+          "> Greater social",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "reduction in",
+          "",
+          "",
+          "",
+          "security through title",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "property related",
+          "",
+          "",
+          "",
+          "deeds updated using",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "disputes and",
+          "",
+          "",
+          "",
+          "technology",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "legal cases",
+          "",
+          "",
+          "",
+          "",
+          ""
+        ],
+        [
+          "4",
+          "",
+          "",
+          "Enabler as determinant of property tax",
+          "Enabler as",
+          "",
+          "> Low levels of property tax collection by several states",
+          "",
+          "> Streamlined levy of",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "determinant of",
+          "",
+          "",
+          "",
+          "property taxes by",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "property tax",
+          "",
+          "",
+          "",
+          "Panchayats leading to",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "empowerment of the",
+          ""
+        ],
+        [
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "",
+          "villages",
+          ""
+        ]
+      ]
+    ],
+    "selected": "pdfplumber",
+    "table_chunks": [
+      " | S. |  |  | Primary |  | Before SVAMITVA | After SVAMITVA |  | \n | No. |  |  | Objective |  |  |  |  | \n1 | 1 |  |  | Banks recognize |  | > Dependence on money lenders with exorbitant interest rates | > Banks amenable to provide loans as per standard practices |  | \n |  |  |  | proof of |  |  |  |  | \n |  |  |  | ownership for |  |  |  |  | \n |  |  |  | rural property |  |  |  |  | \n |  |  |  | owners |  |  |  |  | \n2 |  |  | Aiding survey infrastructure | Aiding survey |  | > Monitoring of works based on laborious ground-work |  | > Panchayats and | \n |  |  |  | infrastructure |  |  |  | Departments can plan | \n |  |  |  |  |  |  |  | their development | \n |  |  |  |  |  |  |  | easily | \n3 |  |  |  | Enabler for |  | > High disputes due to absence of property card with individuals | > Greater social security through title deeds updated using technology | > Greater social | \n |  |  |  | reduction in |  |  |  | security through title | \n |  |  |  | property related |  |  |  | deeds updated using | \n |  |  |  | disputes and |  |  |  | technology | \n |  |  |  | legal cases |  |  |  |  | \n4 |  |  | Enabler as determinant of property tax | Enabler as |  | > Low levels of property tax collection by several states |  | > Streamlined levy of | \n |  |  |  | determinant of |  |  |  | property taxes by | \n |  |  |  | property tax |  |  |  | Panchayats leading to | \n |  |  |  |  |  |  |  | empowerment of the | \n |  |  |  |  |  |  |  | villages | "
+    ],
+    "needs_review": true
+  },
+  {
+    "page": 20,
+    "type": "text",
+    "native_words": 177,
+    "pdfplumber_words": 177,
+    "table_candidates": {
+      "pymupdf": 0,
+      "pdfplumber": 0
+    },
+    "pymupdf": " Expert Committee Report on SVAMITVA\n             Scheme\n\n\n\n\n\n The Report of Expert Committee on SVAMITVA Scheme was released Shri Sunil Kumar, Secretary,\n Ministry of Panchayati Raj during the National Conference on SVAMITVA Scheme and Rural Planning\n   held on 3rd November, 2022 at Bhopal, Madhya Pradesh. It provides the guiding principles that\n States may adopt in order to realize the objectives of the SVAMITVA Scheme holistically. The report\n                                               is available on svamitva.nic.in\n\n  The Committee was formed in February 2022 under the Chairmanship of Sh B K Agarwal, Former\nSecretary to the Government of India and Former Chief Secretary, Government of Himachal Pradesh.\n     It consisted of domain experts from Land Governance, Banking, Survey of India, NIC-GIS, State\nRevenue and Panchayati Raj Departments, Industry and premier Planning and Architecture Institutes.\n\nRecommendations have been curated to promote transparency in the implementation of SVAMITVA\n   Scheme, increase bankability of property cards, promote accurate assessment and collection of\n property tax, wider adoption of SVAMITVA data by different agencies, and develop accurate village\n                  plans for development using spatial data of SVAMITVA Scheme\n\n\n\n\n\n                                 Meri Sampatti Mera Haq                                 20",
+    "pdfplumber": "Expert Committee Report on SVAMITVA\nScheme\nThe Report of Expert Committee on SVAMITVA Scheme was released Shri Sunil Kumar, Secretary,\nMinistry of Panchayati Raj during the National Conference on SVAMITVA Scheme and Rural Planning\nheld on 3rd November, 2022 at Bhopal, Madhya Pradesh. It provides the guiding principles that\nStates may adopt in order to realize the objectives of the SVAMITVA Scheme holistically. The report\nis available on svamitva.nic.in\nThe Committee was formed in February 2022 under the Chairmanship of Sh B K Agarwal, Former\nSecretary to the Government of India and Former Chief Secretary, Government of Himachal Pradesh.\nIt consisted of domain experts from Land Governance, Banking, Survey of India, NIC-GIS, State\nRevenue and Panchayati Raj Departments, Industry and premier Planning and Architecture Institutes.\nRecommendations have been curated to promote transparency in the implementation of SVAMITVA\nScheme, increase bankability of property cards, promote accurate assessment and collection of\nproperty tax, wider adoption of SVAMITVA data by different agencies, and develop accurate village\nplans for development using spatial data of SVAMITVA Scheme\nMeri Sampatti Mera Haq 20",
+    "selected": "PyMuPDF",
+    "agreement": 1.0,
+    "output": " Expert Committee Report on SVAMITVA\n             Scheme\n\n\n\n\n\n The Report of Expert Committee on SVAMITVA Scheme was released Shri Sunil Kumar, Secretary,\n Ministry of Panchayati Raj during the National Conference on SVAMITVA Scheme and Rural Planning\n   held on 3rd November, 2022 at Bhopal, Madhya Pradesh. It provides the guiding principles that\n States may adopt in order to realize the objectives of the SVAMITVA Scheme holistically. The report\n                                               is available on svamitva.nic.in\n\n  The Committee was formed in February 2022 under the Chairmanship of Sh B K Agarwal, Former\nSecretary to the Government of India and Former Chief Secretary, Government of Himachal Pradesh.\n     It consisted of domain experts from Land Governance, Banking, Survey of India, NIC-GIS, State\nRevenue and Panchayati Raj Departments, Industry and premier Planning and Architecture Institutes.\n\nRecommendations have been curated to promote transparency in the implementation of SVAMITVA\n   Scheme, increase bankability of property cards, promote accurate assessment and collection of\n property tax, wider adoption of SVAMITVA data by different agencies, and develop accurate village\n                  plans for development using spatial data of SVAMITVA Scheme\n\n\n\n\n\n                                 Meri Sampatti Mera Haq                                 20",
+    "needs_review": false
+  },
+  {
+    "page": 22,
+    "type": "text",
+    "native_words": 66,
+    "pdfplumber_words": 66,
+    "table_candidates": {
+      "pymupdf": 0,
+      "pdfplumber": 0
+    },
+    "pymupdf": "   Endorsements: Government\n\n\n\n\n\n   Hon’ble Minister, Panchayati Raj, Sh Giriaj Singh inaugurates National Meet on SVAMITVA\n                        Scheme on 14th September 2021\n\nThe conference saw the participation of more than 60 officials from 26 States and UTs, Survey of\nIndia and Central Ministries. Senior officers from the Department of Land Resources, Ministry of\n          Civil Aviation, NITI Aayog, Ministry of Rural Development attended the program.\n\n\n\n\n\n                              Meri Sampatti Mera Haq                                22",
+    "pdfplumber": "Endorsements: Government\nHon’ble Minister, Panchayati Raj, Sh Giriaj Singh inaugurates National Meet on SVAMITVA\nScheme on 14th September 2021\nThe conference saw the participation of more than 60 officials from 26 States and UTs, Survey of\nIndia and Central Ministries. Senior officers from the Department of Land Resources, Ministry of\nCivil Aviation, NITI Aayog, Ministry of Rural Development attended the program.\nMeri Sampatti Mera Haq 22",
+    "selected": "PyMuPDF",
+    "agreement": 1.0,
+    "output": "   Endorsements: Government\n\n\n\n\n\n   Hon’ble Minister, Panchayati Raj, Sh Giriaj Singh inaugurates National Meet on SVAMITVA\n                        Scheme on 14th September 2021\n\nThe conference saw the participation of more than 60 officials from 26 States and UTs, Survey of\nIndia and Central Ministries. Senior officers from the Department of Land Resources, Ministry of\n          Civil Aviation, NITI Aayog, Ministry of Rural Development attended the program.\n\n\n\n\n\n                              Meri Sampatti Mera Haq                                22",
+    "needs_review": false
+  }
+]

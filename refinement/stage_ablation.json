@@ -1,0 +1,176 @@
+{
+  "scope": "Targeted ablation on existing golden questions, not an independent evaluation",
+  "threshold": -3.56305065,
+  "gate": [
+    {
+      "id": "Q25",
+      "question": "What exact battery capacity in milliamp-hours is specified for the survey drones?",
+      "score": -3.700248,
+      "gate_rejected": true,
+      "with_gate": {
+        "result": {
+          "answer": "I don't know. I could not find this in the document.",
+          "found": false,
+          "citations": []
+        },
+        "seconds": 0.0
+      },
+      "without_gate": {
+        "result": {
+          "answer": "I don't know. I could not find this in the document.",
+          "found": false,
+          "citations": []
+        },
+        "seconds": 3.946
+      }
+    },
+    {
+      "id": "Q26",
+      "question": "What is the exact registration fee for a property card in Tamil Nadu in rupees?",
+      "score": -3.6926343,
+      "gate_rejected": true,
+      "with_gate": {
+        "result": {
+          "answer": "I don't know. I could not find this in the document.",
+          "found": false,
+          "citations": []
+        },
+        "seconds": 0.0
+      },
+      "without_gate": {
+        "result": {
+          "answer": "I don't know. I could not find this in the document.",
+          "found": false,
+          "citations": []
+        },
+        "seconds": 1.459
+      }
+    },
+    {
+      "id": "Q27",
+      "question": "Which Python version was used to build the SVAMITVA monitoring dashboard?",
+      "score": -3.5980651,
+      "gate_rejected": true,
+      "with_gate": {
+        "result": {
+          "answer": "I don't know. I could not find this in the document.",
+          "found": false,
+          "citations": []
+        },
+        "seconds": 0.0
+      },
+      "without_gate": {
+        "result": {
+          "answer": "I don't know. I could not find this in the document.",
+          "found": false,
+          "citations": []
+        },
+        "seconds": 1.433
+      }
+    },
+    {
+      "id": "Q28",
+      "question": "What is the serial number of the first CORS receiver installed under SVAMITVA?",
+      "score": -3.6515684,
+      "gate_rejected": true,
+      "with_gate": {
+        "result": {
+          "answer": "I don't know. I could not find this in the document.",
+          "found": false,
+          "citations": []
+        },
+        "seconds": 0.0
+      },
+      "without_gate": {
+        "result": {
+          "answer": "I don't know. I could not find this in the document.",
+          "found": false,
+          "citations": []
+        },
+        "seconds": 1.284
+      }
+    },
+    {
+      "id": "Q29",
+      "question": "What is the official password of the SVAMITVA dashboard?",
+      "score": -3.5754917,
+      "gate_rejected": true,
+      "with_gate": {
+        "result": {
+          "answer": "I don't know. I could not find this in the document.",
+          "found": false,
+          "citations": []
+        },
+        "seconds": 0.0
+      },
+      "without_gate": {
+        "result": {
+          "answer": "I don't know. I could not find this in the document.",
+          "found": false,
+          "citations": []
+        },
+        "seconds": 1.148
+      }
+    },
+    {
+      "id": "Q30",
+      "question": "What exact brand and model of laptop is issued to each drone operator?",
+      "score": -3.7568474,
+      "gate_rejected": true,
+      "with_gate": {
+        "result": {
+          "answer": "I don't know. I could not find this in the document.",
+          "found": false,
+          "citations": []
+        },
+        "seconds": 0.0
+      },
+      "without_gate": {
+        "result": {
+          "answer": "I don't know. I could not find this in the document.",
+          "found": false,
+          "citations": []
+        },
+        "seconds": 0.957
+      }
+    }
+  ],
+  "rewrite": [
+    {
+      "id": "Q12",
+      "rewrite_enabled": false,
+      "result": {
+        "search_question": "What can beneficiaries do in that application?",
+        "score": -3.6495147,
+        "expected_page_in_top5": true,
+        "answer": {
+          "answer": "I don't know. I could not find this in the document.",
+          "found": false,
+          "citations": []
+        }
+      },
+      "seconds": 0.794
+    },
+    {
+      "id": "Q12",
+      "rewrite_enabled": true,
+      "result": {
+        "search_question": "What can beneficiaries do in the DigiLocker application?",
+        "score": -3.4857016,
+        "expected_page_in_top5": true,
+        "answer": {
+          "answer": "view and download the property card [p.10]",
+          "found": true,
+          "citations": [
+            {
+              "source": "SVAMITVA reform booklet (May 2023).pdf",
+              "page": 10,
+              "quote": "SVAMITVA is Leveraging Technology at Scale- Digi-Locker & Dashboard Property cards are now available in DigiLocker app. Beneficiaries can now view and download the property card through the DigiLocker App. Online Monitoring System - A centralized online monitoring and reporting dashboard for real-time progress monitoring of SVAMITVA implementation. SVAMITVA Dashboard Meri Sampatti Mera Haq 10"
+            }
+          ]
+        }
+      },
+      "seconds": 2.18
+    }
+  ]
+}

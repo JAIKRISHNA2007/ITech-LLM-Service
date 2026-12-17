@@ -267,3 +267,16 @@ The corpus is small and the scanned page is simulated. Evaluation uses phrase ma
 - [Gemini API documentation](https://ai.google.dev/gemini-api/docs/openai)
 - [Groq API documentation](https://console.groq.com/docs/overview)
 - [NVIDIA API documentation](https://docs.api.nvidia.com/nim/reference/llm-apis)
+
+
+## Additional M2 refinements - 17 December 2026
+
+- Gemini Vision successfully retested.
+- Original pages 9 and 18 visually verified.
+- Native image-based page 6 successfully processed.
+- Experimental automatic parser detection tested separately.
+- Previously failed Q17 passed three consecutive retests.
+- Additional confidence gate and question rewriting experiments completed.
+- All 30 existing automated tests passed.
+
+Original evaluation results and production implementation remain unchanged. See [M2_REFINEMENT.md](M2_REFINEMENT.md) for detailed results and remaining limitations.

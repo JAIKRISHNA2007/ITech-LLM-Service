@@ -75,3 +75,16 @@ Screenshots: [Render](evidence/render_live.png), [answer](evidence/live_answer.p
 ## Parser review
 
 Saved OCR and table outputs were compared with the original public booklet's extracted text, pages 9 and 18, respectively. The six scan facts and all four table topics are retained. The table includes duplicated cells and irregular spacing; the OCR has capitalization/line-break differences. This was a text-level verification, not a full visual audit, because page-image retrieval was unavailable. The rasterized scan simulation, original review flag, and failed Gemini vision attempt remain disclosed. See the README for the source and review details.
+
+
+## Additional M2 refinements - 17 December 2026
+
+- Gemini Vision successfully retested.
+- Original pages 9 and 18 visually verified.
+- Native image-based page 6 successfully processed.
+- Experimental automatic parser detection tested separately.
+- Previously failed Q17 passed three consecutive retests.
+- Additional confidence gate and question rewriting experiments completed.
+- All 30 existing automated tests passed.
+
+Original evaluation results and production implementation remain unchanged. See [M2_REFINEMENT.md](M2_REFINEMENT.md) for detailed results and remaining limitations.
